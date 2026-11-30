@@ -2,13 +2,13 @@
   "code": "159696",
   "name": "纳指ETF易方达",
   "performance": {
-    "one_month": -10.31,
-    "three_months": -10.86,
-    "six_months": -9.78,
-    "one_year": 1.86,
-    "three_years": 56,
-    "since_inception": 65.13,
-    "as_of": "2026-11-19",
+    "one_month": -11.1,
+    "three_months": -11.85,
+    "six_months": -14.79,
+    "one_year": -2.27,
+    "three_years": 52.99,
+    "since_inception": 62.12,
+    "as_of": "2026-11-26",
     "scale_billion": 57.05,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-23 15:31:39",
-  "fetched_at_ms": 1795419099082,
+  "fetched_at": "2026-11-30 15:31:50",
+  "fetched_at_ms": 1796023910833,
   "sources": {
     "performance": "https://fund.eastmoney.com/159696.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_159696.html"

@@ -2,13 +2,13 @@
   "code": "013308",
   "name": "易方达恒生科技ETF联接",
   "performance": {
-    "one_month": -12.58,
-    "three_months": -24.85,
-    "six_months": -27.85,
-    "one_year": -38.85,
-    "three_years": -19.43,
-    "since_inception": -15.97,
-    "as_of": "2026-11-20",
+    "one_month": -4.05,
+    "three_months": -21.07,
+    "six_months": -25.81,
+    "one_year": -36.95,
+    "three_years": -15.37,
+    "since_inception": -13.12,
+    "as_of": "2026-11-27",
     "scale_billion": 58.87,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-23 15:31:25",
-  "fetched_at_ms": 1795419085099,
+  "fetched_at": "2026-11-30 15:31:35",
+  "fetched_at_ms": 1796023895097,
   "sources": {
     "performance": "https://fund.eastmoney.com/013308.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_013308.html"

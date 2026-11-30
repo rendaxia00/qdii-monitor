@@ -1378,12 +1378,12 @@
     }
   },
   "baseline_as_of": "2026-09-24",
-  "updated_at": "2026-11-30T03:16:04.470Z",
+  "updated_at": "2026-11-30T07:31:12.965Z",
   "last_scan": {
     "as_of": "2026-11-30",
-    "scanned": 122,
+    "scanned": 125,
     "parsed": 0,
-    "discovered": 0,
+    "discovered": 3,
     "errors": 0
   },
   "discovered_funds": [
@@ -1418,6 +1418,54 @@
       "announcement_date": null,
       "verified_by_announcement": false,
       "discovered_at": "2026-10-02"
+    },
+    {
+      "code": "031611",
+      "name": "招商纳斯达克100ETF发起式联接(QDII)T",
+      "topic": "纳斯达克100",
+      "on_exchange": false,
+      "status": null,
+      "distribution_limit_amount": null,
+      "direct_limit_amount": null,
+      "channel_split": false,
+      "channel_ratio": null,
+      "channel_note": null,
+      "announcement_url": null,
+      "announcement_date": null,
+      "verified_by_announcement": false,
+      "discovered_at": "2026-11-30"
+    },
+    {
+      "code": "031893",
+      "name": "华泰柏瑞恒生科技ETF联接(QDII)T",
+      "topic": "恒生科技",
+      "on_exchange": false,
+      "status": null,
+      "distribution_limit_amount": null,
+      "direct_limit_amount": null,
+      "channel_split": false,
+      "channel_ratio": null,
+      "channel_note": null,
+      "announcement_url": null,
+      "announcement_date": null,
+      "verified_by_announcement": false,
+      "discovered_at": "2026-11-30"
+    },
+    {
+      "code": "032048",
+      "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)T",
+      "topic": "纳斯达克100",
+      "on_exchange": false,
+      "status": null,
+      "distribution_limit_amount": null,
+      "direct_limit_amount": null,
+      "channel_split": false,
+      "channel_ratio": null,
+      "channel_note": null,
+      "announcement_url": null,
+      "announcement_date": null,
+      "verified_by_announcement": false,
+      "discovered_at": "2026-11-30"
     }
   ]
 }

@@ -2,13 +2,13 @@
   "code": "159687",
   "name": "亚太精选ETF南方",
   "performance": {
-    "one_month": -9.86,
-    "three_months": -12.38,
-    "six_months": -10.16,
-    "one_year": 5.14,
-    "three_years": 48.2,
-    "since_inception": 58.72,
-    "as_of": "2026-11-19",
+    "one_month": -10.87,
+    "three_months": -17.4,
+    "six_months": -16.32,
+    "one_year": -0.08,
+    "three_years": 43.18,
+    "since_inception": 53.4,
+    "as_of": "2026-11-26",
     "scale_billion": 31.46,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-23 15:31:39",
-  "fetched_at_ms": 1795419099060,
+  "fetched_at": "2026-11-30 15:31:50",
+  "fetched_at_ms": 1796023910785,
   "sources": {
     "performance": "https://fund.eastmoney.com/159687.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_159687.html"

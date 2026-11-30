@@ -2,13 +2,13 @@
   "code": "021189",
   "name": "南方亚太精选ETF联接",
   "performance": {
-    "one_month": -9.37,
-    "three_months": -11.73,
-    "six_months": -8.95,
-    "one_year": 6.69,
+    "one_month": -10.38,
+    "three_months": -16.58,
+    "six_months": -14.93,
+    "one_year": 1.61,
     "three_years": null,
-    "since_inception": 27.83,
-    "as_of": "2026-11-19",
+    "since_inception": 23.69,
+    "as_of": "2026-11-26",
     "scale_billion": 1.9,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-23 15:31:32",
-  "fetched_at_ms": 1795419092699,
+  "fetched_at": "2026-11-30 15:31:42",
+  "fetched_at_ms": 1796023902373,
   "sources": {
     "performance": "https://fund.eastmoney.com/021189.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_021189.html"

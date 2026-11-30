@@ -2,13 +2,13 @@
   "code": "159612",
   "name": "标普500ETF国泰",
   "performance": {
-    "one_month": -6.84,
-    "three_months": -7.87,
-    "six_months": -4.29,
-    "one_year": 2.39,
-    "three_years": 47.23,
-    "since_inception": 78.72,
-    "as_of": "2026-11-19",
+    "one_month": -6.54,
+    "three_months": -7.47,
+    "six_months": -6.26,
+    "one_year": -0.07,
+    "three_years": 46.97,
+    "since_inception": 78.75,
+    "as_of": "2026-11-26",
     "scale_billion": 9.78,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-23 15:31:39",
-  "fetched_at_ms": 1795419099167,
+  "fetched_at": "2026-11-30 15:31:50",
+  "fetched_at_ms": 1796023910097,
   "sources": {
     "performance": "https://fund.eastmoney.com/159612.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_159612.html"

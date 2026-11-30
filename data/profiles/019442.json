@@ -2,13 +2,13 @@
   "code": "019442",
   "name": "万家纳斯达克100指数发起式",
   "performance": {
-    "one_month": -9.74,
-    "three_months": -9.95,
-    "six_months": -8.53,
-    "one_year": 2.1,
-    "three_years": 41.37,
-    "since_inception": 50.29,
-    "as_of": "2026-11-19",
+    "one_month": -10.5,
+    "three_months": -10.9,
+    "six_months": -13.34,
+    "one_year": -1.81,
+    "three_years": 38.91,
+    "since_inception": 47.7,
+    "as_of": "2026-11-26",
     "scale_billion": 6.97,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.2,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-23 15:31:31",
-  "fetched_at_ms": 1795419091274,
+  "fetched_at": "2026-11-30 15:31:40",
+  "fetched_at_ms": 1796023900389,
   "sources": {
     "performance": "https://fund.eastmoney.com/019442.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_019442.html"

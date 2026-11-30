@@ -2,13 +2,13 @@
   "code": "018044",
   "name": "天弘纳斯达克100指数发起",
   "performance": {
-    "one_month": -9.83,
-    "three_months": -10.41,
-    "six_months": -9.35,
-    "one_year": 1.5,
-    "three_years": 44.59,
-    "since_inception": 80.52,
-    "as_of": "2026-11-19",
+    "one_month": -10.57,
+    "three_months": -11.34,
+    "six_months": -14.12,
+    "one_year": -2.39,
+    "three_years": 42.02,
+    "since_inception": 77.43,
+    "as_of": "2026-11-26",
     "scale_billion": 31.7,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.2,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-23 15:31:29",
-  "fetched_at_ms": 1795419089848,
+  "fetched_at": "2026-11-30 15:31:38",
+  "fetched_at_ms": 1796023898777,
   "sources": {
     "performance": "https://fund.eastmoney.com/018044.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_018044.html"

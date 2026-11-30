@@ -2,13 +2,13 @@
   "code": "021778",
   "name": "广发纳指100ETF联接",
   "performance": {
-    "one_month": -10.45,
-    "three_months": -11.27,
-    "six_months": -10.74,
-    "one_year": 0.5,
+    "one_month": -11.21,
+    "three_months": -12.23,
+    "six_months": -15.67,
+    "one_year": -3.61,
     "three_years": null,
-    "since_inception": 25.53,
-    "as_of": "2026-11-19",
+    "since_inception": 23.24,
+    "as_of": "2026-11-26",
     "scale_billion": 24.6,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.18,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-23 15:31:33",
-  "fetched_at_ms": 1795419093274,
+  "fetched_at": "2026-11-30 15:31:43",
+  "fetched_at_ms": 1796023903330,
   "sources": {
     "performance": "https://fund.eastmoney.com/021778.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_021778.html"
