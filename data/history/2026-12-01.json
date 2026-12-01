@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 11:16:20",
+  "generated_at": "2026-12-01 15:31:18",
   "as_of": "2026-12-01",
   "sources": {
     "direct": {
@@ -4266,7 +4266,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.99,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -4304,7 +4304,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 3.01,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4342,7 +4342,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.67,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
