@@ -2,13 +2,13 @@
   "code": "006075",
   "name": "博时标普500ETF联接C",
   "performance": {
-    "one_month": -6.49,
-    "three_months": -7.37,
-    "six_months": -4,
-    "one_year": 2.45,
-    "three_years": 43.49,
-    "since_inception": 149.61,
-    "as_of": "2026-11-19",
+    "one_month": -5.34,
+    "three_months": -6.25,
+    "six_months": -4.48,
+    "one_year": 1.61,
+    "three_years": 45.68,
+    "since_inception": 153.42,
+    "as_of": "2026-11-27",
     "scale_billion": 12.43,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.35,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-23 15:31:17",
-  "fetched_at_ms": 1795419077673,
+  "fetched_at": "2026-12-01 11:16:22",
+  "fetched_at_ms": 1796094982718,
   "sources": {
     "performance": "https://fund.eastmoney.com/006075.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_006075.html"
