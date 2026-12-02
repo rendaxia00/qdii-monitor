@@ -1378,13 +1378,13 @@
     }
   },
   "baseline_as_of": "2026-09-24",
-  "updated_at": "2026-12-02T03:16:01.894Z",
+  "updated_at": "2026-12-02T07:31:02.322Z",
   "last_scan": {
     "as_of": "2026-12-02",
-    "scanned": 123,
+    "scanned": 125,
     "parsed": 0,
     "discovered": 0,
-    "errors": 2
+    "errors": 0
   },
   "discovered_funds": [
     {

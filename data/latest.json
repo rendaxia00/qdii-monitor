@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 11:16:25",
+  "generated_at": "2026-12-02 15:31:23",
   "as_of": "2026-12-02",
   "sources": {
     "direct": {
@@ -27,9 +27,9 @@
   },
   "stats": {
     "total": 167,
-    "open": 37,
+    "open": 38,
     "limited": 49,
-    "suspended": 42,
+    "suspended": 41,
     "closed": 39,
     "on_exchange": 42,
     "sum_distribution_limit": 93745050,
@@ -3835,11 +3835,11 @@
       "name": "宏利印度股票(QDII)C",
       "topic": "印度",
       "index_key": "india",
-      "status": "暂停申购",
+      "status": "开放申购",
       "direct_status": "开放申购",
       "redeem": "开放赎回",
-      "limit_amount": 0,
-      "limit_source": "eastmoney",
+      "limit_amount": null,
+      "limit_source": null,
       "purchasable": true,
       "direct_limit_amount": null,
       "direct_limit_source": null,
@@ -4304,7 +4304,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 3.02,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4342,7 +4342,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.67,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -6415,16 +6415,5 @@
       "fund_url": "https://fund.eastmoney.com/539003.html"
     }
   ],
-  "collect_errors": [
-    {
-      "stage": "announcement-list",
-      "code": "004243",
-      "error": "fetch failed"
-    },
-    {
-      "stage": "announcement-list",
-      "code": "006075",
-      "error": "fetch failed"
-    }
-  ]
+  "collect_errors": []
 }
