@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 11:16:13",
+  "generated_at": "2026-12-03 15:31:30",
   "as_of": "2026-12-03",
   "sources": {
     "direct": {
@@ -4266,7 +4266,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.98,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -4304,7 +4304,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.99,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4342,7 +4342,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.67,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -5751,13 +5751,13 @@
       "tracking_error": 2.17,
       "track_target": "纳斯达克100指数",
       "performance": {
-        "one_month": -3.11,
-        "three_months": -6.4,
-        "six_months": -11.46,
-        "one_year": 1.82,
-        "three_years": 58.62,
-        "since_inception": 127.75,
-        "as_of": "2026-12-01",
+        "one_month": -2.07,
+        "three_months": -7.06,
+        "six_months": -12.27,
+        "one_year": 0.51,
+        "three_years": 57.85,
+        "since_inception": 126.64,
+        "as_of": "2026-12-02",
         "scale_billion": 139.14,
         "scale_as_of": "2026-09-30"
       },
