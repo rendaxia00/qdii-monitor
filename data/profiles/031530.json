@@ -1,0 +1,30 @@
+{
+  "code": "031530",
+  "name": "天弘标普500发起",
+  "performance": {
+    "one_month": null,
+    "three_months": null,
+    "six_months": null,
+    "one_year": 2.66,
+    "three_years": null,
+    "since_inception": 0.86,
+    "as_of": "2026-12-02",
+    "scale_billion": null,
+    "scale_as_of": null
+  },
+  "inception_date": "2026-11-30",
+  "inception_size_billion_shares": null,
+  "scale_billion": null,
+  "scale_as_of": null,
+  "management_fee": 0.36,
+  "custody_fee": 0.2,
+  "sales_service_fee": 0.2,
+  "fund_type": "QDII-FOF",
+  "purchase_fee": null,
+  "fetched_at": "2026-12-04 15:43:28",
+  "fetched_at_ms": 1796370208927,
+  "sources": {
+    "performance": "https://fund.eastmoney.com/031530.html",
+    "overview": "https://fundf10.eastmoney.com/jbgk_031530.html"
+  }
+}

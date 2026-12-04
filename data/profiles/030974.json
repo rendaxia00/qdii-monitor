@@ -1,0 +1,30 @@
+{
+  "code": "030974",
+  "name": "博时大中华亚太精选人民币T",
+  "performance": {
+    "one_month": null,
+    "three_months": null,
+    "six_months": null,
+    "one_year": 32.25,
+    "three_years": null,
+    "since_inception": null,
+    "as_of": "--",
+    "scale_billion": null,
+    "scale_as_of": null
+  },
+  "inception_date": "2026-12-07",
+  "inception_size_billion_shares": null,
+  "scale_billion": null,
+  "scale_as_of": null,
+  "management_fee": 0.72,
+  "custody_fee": 0.2,
+  "sales_service_fee": 0.4,
+  "fund_type": "QDII-普通股票",
+  "purchase_fee": null,
+  "fetched_at": "2026-12-04 15:43:28",
+  "fetched_at_ms": 1796370208885,
+  "sources": {
+    "performance": "https://fund.eastmoney.com/030974.html",
+    "overview": "https://fundf10.eastmoney.com/jbgk_030974.html"
+  }
+}
