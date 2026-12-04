@@ -1375,14 +1375,71 @@
         "combined_share_limit": false,
         "confidence": "high"
       }
+    },
+    "AN202612041832362004": {
+      "parsed_at": "2026-12-04T03:15:42.886Z",
+      "parser_version": 2,
+      "fund_codes": [
+        "006479",
+        "021778",
+        "270042"
+      ],
+      "patch": null
+    },
+    "AN202612041832358986": {
+      "parsed_at": "2026-12-04T03:15:51.781Z",
+      "parser_version": 2,
+      "fund_codes": [
+        "027396",
+        "027395"
+      ],
+      "patch": {
+        "id": "AN202612041832358986",
+        "title": "关于鹏华恒生科技交易型开放式指数证券投资基金发起式联接基金(QDII)2026年非港股通交易日暂停申购、赎回和定期定额投资业务的公告",
+        "publish_date": "2026-12-04",
+        "effective_date": "2026-12-24",
+        "status": "暂停申购",
+        "direct_amount": null,
+        "distribution_amount": null,
+        "direct_specified": false,
+        "distribution_specified": false,
+        "generic_specified": false,
+        "channel_split": false,
+        "channel_ratio": null,
+        "combined_share_limit": false,
+        "confidence": "high"
+      }
+    },
+    "AN202612041832352834": {
+      "parsed_at": "2026-12-04T03:15:51.928Z",
+      "parser_version": 2,
+      "fund_codes": [
+        "032048"
+      ],
+      "patch": {
+        "id": "AN202612041832352834",
+        "title": "华泰柏瑞纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)T类份额类份额开放日常申购(赎回、定期定额投资)及限制大额申购(含定期定额投资)业务公告",
+        "publish_date": "2026-12-04",
+        "effective_date": "2026-12-07",
+        "status": "限大额",
+        "direct_amount": 5,
+        "distribution_amount": 5,
+        "direct_specified": true,
+        "distribution_specified": true,
+        "generic_specified": true,
+        "channel_split": false,
+        "channel_ratio": null,
+        "combined_share_limit": true,
+        "confidence": "high"
+      }
     }
   },
   "baseline_as_of": "2026-09-24",
-  "updated_at": "2026-12-03T07:31:09.252Z",
+  "updated_at": "2026-12-04T03:15:51.933Z",
   "last_scan": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "scanned": 125,
-    "parsed": 0,
+    "parsed": 3,
     "discovered": 0,
     "errors": 0
   },
