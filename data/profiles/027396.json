@@ -2,13 +2,13 @@
   "code": "027396",
   "name": "鹏华恒生科技ETF发起式联接C",
   "performance": {
-    "one_month": -2.49,
+    "one_month": -7.87,
     "three_months": null,
     "six_months": null,
-    "one_year": 49.69,
+    "one_year": 52.9,
     "three_years": null,
-    "since_inception": -2.49,
-    "as_of": "2026-11-27",
+    "since_inception": -7.11,
+    "as_of": "2026-12-04",
     "scale_billion": 0,
     "scale_as_of": "2026-10-26"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.2,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-29 11:16:24",
-  "fetched_at_ms": 1795922184770,
+  "fetched_at": "2026-12-06 11:16:33",
+  "fetched_at_ms": 1796526993772,
   "sources": {
     "performance": "https://fund.eastmoney.com/027396.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_027396.html"
