@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 11:16:34",
+  "generated_at": "2026-12-07 15:31:25",
   "as_of": "2026-12-07",
   "sources": {
     "direct": {
@@ -4456,7 +4456,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.17,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4494,7 +4494,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.04,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4532,7 +4532,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.68,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4570,7 +4570,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.74,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -4684,7 +4684,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 4.07,
+      "tracking_error": null,
       "track_target": "法兰克福DAX指数",
       "performance": {
         "one_month": null,
@@ -4722,7 +4722,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 6.82,
+      "tracking_error": null,
       "track_target": "东京日经225指数",
       "performance": {
         "one_month": null,
@@ -4760,7 +4760,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 4.15,
+      "tracking_error": null,
       "track_target": "法国CAC40指数",
       "performance": {
         "one_month": null,
@@ -4798,7 +4798,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 0.98,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -4836,7 +4836,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.76,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -5026,7 +5026,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.26,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -5216,7 +5216,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.98,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -5254,7 +5254,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.99,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -5330,7 +5330,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.97,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -5406,7 +5406,7 @@
       "channel_note": null,
       "limit_group": "AN202612041832352834",
       "on_exchange": false,
-      "tracking_error": 1.67,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
