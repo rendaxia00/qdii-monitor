@@ -2,13 +2,13 @@
   "code": "513880",
   "name": "日经225ETF华安",
   "performance": {
-    "one_month": -8.25,
-    "three_months": -11.83,
-    "six_months": -11.12,
-    "one_year": 9.93,
-    "three_years": 55.37,
-    "since_inception": 80.41,
-    "as_of": "2026-11-27",
+    "one_month": 1.51,
+    "three_months": -12.69,
+    "six_months": -12.01,
+    "one_year": 9.2,
+    "three_years": 56.49,
+    "since_inception": 81.69,
+    "as_of": "2026-12-07",
     "scale_billion": 27.77,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-30 15:31:55",
-  "fetched_at_ms": 1796023915605,
+  "fetched_at": "2026-12-08 11:16:55",
+  "fetched_at_ms": 1796699815352,
   "sources": {
     "performance": "https://fund.eastmoney.com/513880.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_513880.html"

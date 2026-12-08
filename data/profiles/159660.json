@@ -2,13 +2,13 @@
   "code": "159660",
   "name": "纳指ETF汇添富",
   "performance": {
-    "one_month": -11.12,
-    "three_months": -11.92,
-    "six_months": -14.84,
-    "one_year": -2.43,
-    "three_years": 52.73,
-    "since_inception": 90.19,
-    "as_of": "2026-11-26",
+    "one_month": -5.6,
+    "three_months": -10.04,
+    "six_months": -13.19,
+    "one_year": -0.57,
+    "three_years": 59.31,
+    "since_inception": 96.27,
+    "as_of": "2026-12-04",
     "scale_billion": 57.74,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-30 15:31:50",
-  "fetched_at_ms": 1796023910591,
+  "fetched_at": "2026-12-08 11:16:50",
+  "fetched_at_ms": 1796699810232,
   "sources": {
     "performance": "https://fund.eastmoney.com/159660.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_159660.html"

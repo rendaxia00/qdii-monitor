@@ -2,13 +2,13 @@
   "code": "016057",
   "name": "博时纳斯达克100ETF发起式联接",
   "performance": {
-    "one_month": -10.51,
-    "three_months": -11.08,
-    "six_months": -13.68,
-    "one_year": -1.41,
-    "three_years": 46.03,
-    "since_inception": 84.41,
-    "as_of": "2026-11-26",
+    "one_month": -5.25,
+    "three_months": -9.3,
+    "six_months": -12.16,
+    "one_year": 0.37,
+    "three_years": 52.02,
+    "since_inception": 89.98,
+    "as_of": "2026-12-04",
     "scale_billion": 6.69,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.3,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-30 15:31:37",
-  "fetched_at_ms": 1796023897683,
+  "fetched_at": "2026-12-08 11:16:37",
+  "fetched_at_ms": 1796699797100,
   "sources": {
     "performance": "https://fund.eastmoney.com/016057.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_016057.html"

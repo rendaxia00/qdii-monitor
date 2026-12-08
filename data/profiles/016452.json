@@ -2,13 +2,13 @@
   "code": "016452",
   "name": "南方纳斯达克100指数发起",
   "performance": {
-    "one_month": -10.6,
-    "three_months": -11.35,
-    "six_months": -14.21,
-    "one_year": -2.36,
-    "three_years": 44.19,
-    "since_inception": 101.3,
-    "as_of": "2026-11-26",
+    "one_month": -5.29,
+    "three_months": -9.54,
+    "six_months": -12.65,
+    "one_year": -0.57,
+    "three_years": 50.26,
+    "since_inception": 107.48,
+    "as_of": "2026-12-04",
     "scale_billion": 67.32,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-30 15:31:37",
-  "fetched_at_ms": 1796023897729,
+  "fetched_at": "2026-12-08 11:16:37",
+  "fetched_at_ms": 1796699797552,
   "sources": {
     "performance": "https://fund.eastmoney.com/016452.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_016452.html"

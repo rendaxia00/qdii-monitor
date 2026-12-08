@@ -2,13 +2,13 @@
   "code": "012570",
   "name": "建信恒生科技指数发起",
   "performance": {
-    "one_month": -4.2,
-    "three_months": -21.48,
-    "six_months": -26.46,
-    "one_year": -37.68,
-    "three_years": -17.66,
-    "since_inception": -0.8,
-    "as_of": "2026-11-27",
+    "one_month": -14.02,
+    "three_months": -23.08,
+    "six_months": -28.99,
+    "one_year": -40.77,
+    "three_years": -14.57,
+    "since_inception": -4.78,
+    "as_of": "2026-12-07",
     "scale_billion": 9.41,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-30 15:31:33",
-  "fetched_at_ms": 1796023893354,
+  "fetched_at": "2026-12-08 11:16:34",
+  "fetched_at_ms": 1796699794472,
   "sources": {
     "performance": "https://fund.eastmoney.com/012570.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_012570.html"

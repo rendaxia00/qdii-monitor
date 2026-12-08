@@ -2,13 +2,13 @@
   "code": "015300",
   "name": "华夏纳斯达克100ETF发起式联接",
   "performance": {
-    "one_month": -10.49,
-    "three_months": -10.98,
-    "six_months": -13.8,
-    "one_year": -2.06,
-    "three_years": 44.63,
-    "since_inception": 76.61,
-    "as_of": "2026-11-26",
+    "one_month": -5.08,
+    "three_months": -8.85,
+    "six_months": -12.06,
+    "one_year": 0.05,
+    "three_years": 51.08,
+    "since_inception": 82.45,
+    "as_of": "2026-12-04",
     "scale_billion": 1.64,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.3,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-30 15:31:37",
-  "fetched_at_ms": 1796023897108,
+  "fetched_at": "2026-12-08 11:16:36",
+  "fetched_at_ms": 1796699796708,
   "sources": {
     "performance": "https://fund.eastmoney.com/015300.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_015300.html"

@@ -2,13 +2,13 @@
   "code": "022005",
   "name": "广发恒生科技ETF联接",
   "performance": {
-    "one_month": -4.06,
-    "three_months": -21.45,
-    "six_months": -26.37,
-    "one_year": -37.75,
+    "one_month": -13.56,
+    "three_months": -22.51,
+    "six_months": -28.57,
+    "one_year": -40.53,
     "three_years": null,
-    "since_inception": -4.74,
-    "as_of": "2026-11-27",
+    "since_inception": -8.12,
+    "as_of": "2026-12-07",
     "scale_billion": 2.29,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.01,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-30 15:31:43",
-  "fetched_at_ms": 1796023903677,
+  "fetched_at": "2026-12-08 11:16:43",
+  "fetched_at_ms": 1796699803193,
   "sources": {
     "performance": "https://fund.eastmoney.com/022005.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_022005.html"

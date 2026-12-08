@@ -2,13 +2,13 @@
   "code": "159513",
   "name": "纳斯达克100ETF大成",
   "performance": {
-    "one_month": -11.21,
-    "three_months": -12.23,
-    "six_months": -15.29,
-    "one_year": -3.16,
-    "three_years": 47.87,
-    "since_inception": 44.84,
-    "as_of": "2026-11-26",
+    "one_month": -5.68,
+    "three_months": -10.35,
+    "six_months": -13.62,
+    "one_year": -1.31,
+    "three_years": 54.2,
+    "since_inception": 49.44,
+    "as_of": "2026-12-04",
     "scale_billion": 82.47,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-30 15:31:49",
-  "fetched_at_ms": 1796023909861,
+  "fetched_at": "2026-12-08 11:16:49",
+  "fetched_at_ms": 1796699809317,
   "sources": {
     "performance": "https://fund.eastmoney.com/159513.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_159513.html"

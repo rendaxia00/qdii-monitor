@@ -2,13 +2,13 @@
   "code": "159561",
   "name": "德国ETF嘉实",
   "performance": {
-    "one_month": -2.99,
-    "three_months": -10.75,
-    "six_months": -7.57,
-    "one_year": -5.91,
+    "one_month": -5.6,
+    "three_months": -8.35,
+    "six_months": -5.14,
+    "one_year": -5.93,
     "three_years": null,
-    "since_inception": 23.48,
-    "as_of": "2026-11-26",
+    "since_inception": 24.97,
+    "as_of": "2026-12-04",
     "scale_billion": 17.25,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-30 15:31:49",
-  "fetched_at_ms": 1796023909897,
+  "fetched_at": "2026-12-08 11:16:50",
+  "fetched_at_ms": 1796699810655,
   "sources": {
     "performance": "https://fund.eastmoney.com/159561.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_159561.html"

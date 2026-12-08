@@ -2,13 +2,13 @@
   "code": "159741",
   "name": "恒生科技ETF嘉实",
   "performance": {
-    "one_month": -4.32,
-    "three_months": -22.09,
-    "six_months": -26.91,
-    "one_year": -38.49,
-    "three_years": -16.02,
-    "since_inception": -54.64,
-    "as_of": "2026-11-27",
+    "one_month": -14.2,
+    "three_months": -23.36,
+    "six_months": -29.24,
+    "one_year": -41.37,
+    "three_years": -12.15,
+    "since_inception": -56.31,
+    "as_of": "2026-12-07",
     "scale_billion": 8.12,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-30 15:31:51",
-  "fetched_at_ms": 1796023911105,
+  "fetched_at": "2026-12-08 11:16:52",
+  "fetched_at_ms": 1796699812402,
   "sources": {
     "performance": "https://fund.eastmoney.com/159741.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_159741.html"

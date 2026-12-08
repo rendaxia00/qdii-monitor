@@ -2,13 +2,13 @@
   "code": "023373",
   "name": "建信富时100指数",
   "performance": {
-    "one_month": -3,
-    "three_months": -6.18,
-    "six_months": -2.67,
-    "one_year": 4.35,
+    "one_month": -1.72,
+    "three_months": -3.1,
+    "six_months": 1.11,
+    "one_year": 5.29,
     "three_years": null,
-    "since_inception": 19.55,
-    "as_of": "2026-11-26",
+    "since_inception": 22.07,
+    "as_of": "2026-12-04",
     "scale_billion": 0.3,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.4,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-30 15:31:45",
-  "fetched_at_ms": 1796023905173,
+  "fetched_at": "2026-12-08 11:16:45",
+  "fetched_at_ms": 1796699805537,
   "sources": {
     "performance": "https://fund.eastmoney.com/023373.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_023373.html"

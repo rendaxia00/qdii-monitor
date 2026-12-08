@@ -2,13 +2,13 @@
   "code": "019547",
   "name": "招商纳斯达克100ETF发起式联接",
   "performance": {
-    "one_month": -10.26,
-    "three_months": -10.88,
-    "six_months": -13.37,
-    "one_year": -1.51,
-    "three_years": null,
-    "since_inception": 39.12,
-    "as_of": "2026-11-26",
+    "one_month": -5.01,
+    "three_months": -9.01,
+    "six_months": -11.71,
+    "one_year": 0.34,
+    "three_years": 43.41,
+    "since_inception": 43.44,
+    "as_of": "2026-12-04",
     "scale_billion": 23.23,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-30 15:31:40",
-  "fetched_at_ms": 1796023900762,
+  "fetched_at": "2026-12-08 11:16:39",
+  "fetched_at_ms": 1796699799923,
   "sources": {
     "performance": "https://fund.eastmoney.com/019547.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_019547.html"

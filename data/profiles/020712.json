@@ -2,13 +2,13 @@
   "code": "020712",
   "name": "华安三菱日联日经225ETF发起式联接",
   "performance": {
-    "one_month": -7.76,
-    "three_months": -11.37,
-    "six_months": -10.8,
-    "one_year": 9.65,
+    "one_month": 1.47,
+    "three_months": -12.07,
+    "six_months": -11.61,
+    "one_year": 8.88,
     "three_years": null,
-    "since_inception": 24.25,
-    "as_of": "2026-11-27",
+    "since_inception": 25.13,
+    "as_of": "2026-12-07",
     "scale_billion": 3.04,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-30 15:31:41",
-  "fetched_at_ms": 1796023901425,
+  "fetched_at": "2026-12-08 11:16:42",
+  "fetched_at_ms": 1796699802080,
   "sources": {
     "performance": "https://fund.eastmoney.com/020712.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_020712.html"

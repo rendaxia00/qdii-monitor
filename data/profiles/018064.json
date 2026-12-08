@@ -2,13 +2,13 @@
   "code": "018064",
   "name": "华夏标普500ETF发起式联接",
   "performance": {
-    "one_month": -6.09,
-    "three_months": -6.66,
-    "six_months": -5.58,
-    "one_year": 0.28,
-    "three_years": 41.48,
-    "since_inception": 58.93,
-    "as_of": "2026-11-26",
+    "one_month": -4.79,
+    "three_months": -5.47,
+    "six_months": -4.66,
+    "one_year": 1.53,
+    "three_years": 43.89,
+    "since_inception": 61.67,
+    "as_of": "2026-12-04",
     "scale_billion": 3.27,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-11-30 15:31:38",
-  "fetched_at_ms": 1796023898920,
+  "fetched_at": "2026-12-08 11:16:38",
+  "fetched_at_ms": 1796699798734,
   "sources": {
     "performance": "https://fund.eastmoney.com/018064.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_018064.html"
