@@ -2,13 +2,13 @@
   "code": "000614",
   "name": "华安德国",
   "performance": {
-    "one_month": -2.38,
-    "three_months": -9.74,
-    "six_months": -6.52,
-    "one_year": -5.65,
-    "three_years": 36.59,
-    "since_inception": 86.31,
-    "as_of": "2026-11-27",
+    "one_month": -5.14,
+    "three_months": -7.94,
+    "six_months": -4.91,
+    "one_year": -5.95,
+    "three_years": 34.49,
+    "since_inception": 87.07,
+    "as_of": "2026-12-04",
     "scale_billion": 4.09,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-01 15:31:20",
-  "fetched_at_ms": 1796110280581,
+  "fetched_at": "2026-12-08 15:31:41",
+  "fetched_at_ms": 1796715101017,
   "sources": {
     "performance": "https://fund.eastmoney.com/000614.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_000614.html"
