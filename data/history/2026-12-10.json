@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 11:16:33",
+  "generated_at": "2026-12-10 15:31:33",
   "as_of": "2026-12-10",
   "sources": {
     "direct": {
@@ -32,11 +32,11 @@
     "suspended": 41,
     "closed": 56,
     "on_exchange": 42,
-    "sum_distribution_limit": 93745065,
+    "sum_distribution_limit": 93747045,
     "sum_direct_limit": 83809020,
     "n_distribution_limited": 50,
     "n_direct_limited": 44,
-    "sum_distribution_limit_actual": 93744760,
+    "sum_distribution_limit_actual": 93746740,
     "sum_direct_limit_actual": 83808715,
     "n_distribution_limited_actual": 47,
     "n_direct_limited_actual": 41,
@@ -1457,13 +1457,13 @@
       "tracking_error": 2.52,
       "track_target": "纳斯达克100指数",
       "performance": {
-        "one_month": -0.84,
-        "three_months": -9.31,
-        "six_months": -9.85,
-        "one_year": -0.54,
-        "three_years": 48.78,
-        "since_inception": 83.71,
-        "as_of": "2026-12-08",
+        "one_month": -3.38,
+        "three_months": -8.43,
+        "six_months": -8.33,
+        "one_year": -0.06,
+        "three_years": 49.73,
+        "since_inception": 84.89,
+        "as_of": "2026-12-09",
         "scale_billion": 3.26,
         "scale_as_of": "2026-09-30"
       },
@@ -2736,7 +2736,7 @@
       "status": "限大额",
       "direct_status": "限大额",
       "redeem": "开放赎回",
-      "limit_amount": 10,
+      "limit_amount": 1000,
       "limit_source": "eastmoney",
       "purchasable": true,
       "direct_limit_amount": 10,
@@ -2774,7 +2774,7 @@
       "status": "限大额",
       "direct_status": "限大额",
       "redeem": "开放赎回",
-      "limit_amount": 10,
+      "limit_amount": 1000,
       "limit_source": "eastmoney",
       "purchasable": true,
       "direct_limit_amount": 10,
@@ -4456,7 +4456,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.17,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4532,7 +4532,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.68,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4570,7 +4570,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.75,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -4608,7 +4608,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.11,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4646,7 +4646,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 10.54,
+      "tracking_error": null,
       "track_target": "富时亚太低碳精选指数",
       "performance": {
         "one_month": null,
@@ -4684,7 +4684,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 4.1,
+      "tracking_error": null,
       "track_target": "法兰克福DAX指数",
       "performance": {
         "one_month": null,
@@ -4722,7 +4722,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 6.81,
+      "tracking_error": null,
       "track_target": "东京日经225指数",
       "performance": {
         "one_month": null,
@@ -4760,7 +4760,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 4.17,
+      "tracking_error": null,
       "track_target": "法国CAC40指数",
       "performance": {
         "one_month": null,
@@ -4798,7 +4798,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 0.98,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -4836,7 +4836,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.77,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -5026,7 +5026,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.27,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -5216,7 +5216,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -5254,7 +5254,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.99,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -5330,7 +5330,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.97,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -5368,7 +5368,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.5,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -5406,7 +5406,7 @@
       "channel_note": null,
       "limit_group": "AN202612041832352834",
       "on_exchange": false,
-      "tracking_error": 1.68,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
