@@ -1599,11 +1599,11 @@
     }
   },
   "baseline_as_of": "2026-09-24",
-  "updated_at": "2026-12-11T03:16:19.864Z",
+  "updated_at": "2026-12-11T07:31:02.403Z",
   "last_scan": {
     "as_of": "2026-12-11",
     "scanned": 153,
-    "parsed": 3,
+    "parsed": 0,
     "discovered": 0,
     "errors": 0
   },
