@@ -5,10 +5,10 @@
     "one_month": null,
     "three_months": null,
     "six_months": null,
-    "one_year": 2.66,
+    "one_year": 1.82,
     "three_years": null,
-    "since_inception": 0.86,
-    "as_of": "2026-12-02",
+    "since_inception": -3.52,
+    "as_of": "2026-12-10",
     "scale_billion": null,
     "scale_as_of": null
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.2,
   "fund_type": "QDII-FOF",
   "purchase_fee": null,
-  "fetched_at": "2026-12-04 15:43:28",
-  "fetched_at_ms": 1796370208927,
+  "fetched_at": "2026-12-12 11:16:35",
+  "fetched_at_ms": 1797045395242,
   "sources": {
     "performance": "https://fund.eastmoney.com/031530.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_031530.html"

@@ -1596,14 +1596,37 @@
         "combined_share_limit": false,
         "confidence": "high"
       }
+    },
+    "AN202612121832640380": {
+      "parsed_at": "2026-12-12T03:15:57.323Z",
+      "parser_version": 2,
+      "fund_codes": [
+        "160213"
+      ],
+      "patch": {
+        "id": "AN202612121832640380",
+        "title": "关于国泰纳斯达克100指数证券投资基金恢复申购及定期定额投资业务(限制大额)的公告",
+        "publish_date": "2026-12-12",
+        "effective_date": "2026-12-14",
+        "status": "限大额",
+        "direct_amount": 10,
+        "distribution_amount": 10,
+        "direct_specified": true,
+        "distribution_specified": true,
+        "generic_specified": true,
+        "channel_split": false,
+        "channel_ratio": null,
+        "combined_share_limit": false,
+        "confidence": "high"
+      }
     }
   },
   "baseline_as_of": "2026-09-24",
-  "updated_at": "2026-12-11T07:31:02.403Z",
+  "updated_at": "2026-12-12T03:16:00.202Z",
   "last_scan": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-12",
     "scanned": 153,
-    "parsed": 0,
+    "parsed": 1,
     "discovered": 0,
     "errors": 0
   },
