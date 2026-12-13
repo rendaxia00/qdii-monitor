@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-12 11:16:29",
-  "as_of": "2026-12-12",
+  "generated_at": "2026-12-13 11:16:39",
+  "as_of": "2026-12-13",
   "sources": {
     "direct": {
       "name": "东方财富基金公告 + 本地基金目录",
       "url": "https://fund.eastmoney.com/gonggao/",
-      "as_of": "2026-12-12"
+      "as_of": "2026-12-13"
     },
     "distribution": {
       "name": "天天基金 基金档案页",
       "url": "https://fund.eastmoney.com/",
-      "as_of": "2026-12-12"
+      "as_of": "2026-12-13"
     }
   },
   "declared": {
@@ -5368,7 +5368,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": null,
+      "tracking_error": 1.51,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
