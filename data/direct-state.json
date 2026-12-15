@@ -1619,14 +1619,91 @@
         "combined_share_limit": false,
         "confidence": "high"
       }
+    },
+    "AN202612151832714678": {
+      "parsed_at": "2026-12-15T03:15:46.437Z",
+      "parser_version": 2,
+      "fund_codes": [
+        "006075",
+        "018738",
+        "050025",
+        "031837"
+      ],
+      "patch": {
+        "id": "AN202612151832714678",
+        "title": "博时标普500交易型开放式指数证券投资基金联接基金T类份额暂停申购业务公告",
+        "publish_date": "2026-12-15",
+        "effective_date": "2026-12-15",
+        "status": "暂停申购",
+        "direct_amount": null,
+        "distribution_amount": null,
+        "direct_specified": false,
+        "distribution_specified": false,
+        "generic_specified": false,
+        "channel_split": false,
+        "channel_ratio": null,
+        "combined_share_limit": false,
+        "confidence": "high"
+      }
+    },
+    "AN202612151832718533": {
+      "parsed_at": "2026-12-15T03:15:49.217Z",
+      "parser_version": 2,
+      "fund_codes": [
+        "016055",
+        "016057",
+        "024237",
+        "030171"
+      ],
+      "patch": {
+        "id": "AN202612151832718533",
+        "title": "博时纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)T类份额暂停申购业务公告",
+        "publish_date": "2026-12-15",
+        "effective_date": "2026-12-15",
+        "status": "暂停申购",
+        "direct_amount": null,
+        "distribution_amount": null,
+        "direct_specified": false,
+        "distribution_specified": false,
+        "generic_specified": false,
+        "channel_split": false,
+        "channel_ratio": null,
+        "combined_share_limit": false,
+        "confidence": "high"
+      }
+    },
+    "AN202612151832714686": {
+      "parsed_at": "2026-12-15T03:15:52.827Z",
+      "parser_version": 2,
+      "fund_codes": [
+        "021189",
+        "021190",
+        "030785"
+      ],
+      "patch": {
+        "id": "AN202612151832714686",
+        "title": "关于调整南方基金南方东英富时亚太精选交易型开放式指数证券投资基金发起式联接基金(QDII)申购和定投业务金额限制的公告",
+        "publish_date": "2026-12-15",
+        "effective_date": "2026-12-15",
+        "status": "限大额",
+        "direct_amount": null,
+        "distribution_amount": 50000,
+        "direct_specified": false,
+        "distribution_specified": true,
+        "generic_specified": false,
+        "channel_split": false,
+        "channel_ratio": null,
+        "combined_share_limit": false,
+        "confidence": "high"
+      }
     }
   },
   "baseline_as_of": "2026-09-24",
-  "updated_at": "2026-12-14T07:31:12.955Z",
+  "updated_at": "2026-12-15T03:16:01.460Z",
   "last_scan": {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "scanned": 153,
-    "parsed": 0,
+    "parsed": 3,
     "discovered": 0,
     "errors": 0
   },
