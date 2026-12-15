@@ -2,13 +2,13 @@
   "code": "004243",
   "name": "广发道琼斯石油指数人民币C",
   "performance": {
-    "one_month": -2.5,
-    "three_months": -6.19,
-    "six_months": 6.53,
-    "one_year": 24.02,
-    "three_years": 27.71,
-    "since_inception": 187.29,
-    "as_of": "2026-12-04",
+    "one_month": -9.84,
+    "three_months": -14.31,
+    "six_months": 3.32,
+    "one_year": 16.85,
+    "three_years": 22.43,
+    "since_inception": 167.71,
+    "as_of": "2026-12-11",
     "scale_billion": 2.05,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.3,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:31",
-  "fetched_at_ms": 1796699791858,
+  "fetched_at": "2026-12-15 15:31:29",
+  "fetched_at_ms": 1797319889905,
   "sources": {
     "performance": "https://fund.eastmoney.com/004243.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_004243.html"

@@ -2,13 +2,13 @@
   "code": "159501",
   "name": "纳指ETF嘉实",
   "performance": {
-    "one_month": -5.59,
-    "three_months": -10.01,
-    "six_months": -13.19,
-    "one_year": -0.52,
-    "three_years": 55.94,
-    "since_inception": 68.74,
-    "as_of": "2026-12-04",
+    "one_month": -7.39,
+    "three_months": -11.33,
+    "six_months": -12.19,
+    "one_year": -2.96,
+    "three_years": 48.76,
+    "since_inception": 65.17,
+    "as_of": "2026-12-11",
     "scale_billion": 133.68,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:48",
-  "fetched_at_ms": 1796699808686,
+  "fetched_at": "2026-12-15 15:31:41",
+  "fetched_at_ms": 1797319901164,
   "sources": {
     "performance": "https://fund.eastmoney.com/159501.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_159501.html"

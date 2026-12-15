@@ -2,13 +2,13 @@
   "code": "008764",
   "name": "天弘越南市场股票发起",
   "performance": {
-    "one_month": -6.64,
-    "three_months": -11.83,
-    "six_months": -11.53,
-    "one_year": -17.23,
-    "three_years": 7.68,
-    "since_inception": 41.85,
-    "as_of": "2026-12-04",
+    "one_month": -6.97,
+    "three_months": -10.27,
+    "six_months": -10.12,
+    "one_year": -14.75,
+    "three_years": 7.35,
+    "since_inception": 41.58,
+    "as_of": "2026-12-11",
     "scale_billion": 13.63,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.25,
   "fund_type": "QDII-普通股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:32",
-  "fetched_at_ms": 1796699792547,
+  "fetched_at": "2026-12-15 15:31:31",
+  "fetched_at_ms": 1797319891329,
   "sources": {
     "performance": "https://fund.eastmoney.com/008764.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_008764.html"

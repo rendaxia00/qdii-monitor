@@ -2,13 +2,13 @@
   "code": "027165",
   "name": "富国恒生科技ETF联接",
   "performance": {
-    "one_month": -13.85,
-    "three_months": -22.84,
-    "six_months": -25.09,
-    "one_year": 48.56,
+    "one_month": -4.74,
+    "three_months": -16.32,
+    "six_months": -22.13,
+    "one_year": 43.55,
     "three_years": null,
-    "since_inception": -25.09,
-    "as_of": "2026-12-07",
+    "since_inception": -22.46,
+    "as_of": "2026-12-14",
     "scale_billion": 2.03,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.2,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:46",
-  "fetched_at_ms": 1796699806381,
+  "fetched_at": "2026-12-15 15:31:39",
+  "fetched_at_ms": 1797319899752,
   "sources": {
     "performance": "https://fund.eastmoney.com/027165.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_027165.html"

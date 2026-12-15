@@ -2,13 +2,13 @@
   "code": "513100",
   "name": "纳指ETF国泰",
   "performance": {
-    "one_month": -5.6,
-    "three_months": -10.02,
-    "six_months": -13.26,
-    "one_year": -0.66,
-    "three_years": 57.97,
-    "since_inception": 798.05,
-    "as_of": "2026-12-04",
+    "one_month": -7.39,
+    "three_months": -11.35,
+    "six_months": -12.25,
+    "one_year": -3.13,
+    "three_years": 50.65,
+    "since_inception": 779.05,
+    "as_of": "2026-12-11",
     "scale_billion": 197.66,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:53",
-  "fetched_at_ms": 1796699813131,
+  "fetched_at": "2026-12-15 15:31:45",
+  "fetched_at_ms": 1797319905004,
   "sources": {
     "performance": "https://fund.eastmoney.com/513100.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_513100.html"

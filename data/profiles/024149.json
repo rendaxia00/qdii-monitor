@@ -2,13 +2,13 @@
   "code": "024149",
   "name": "长城恒生科技指数",
   "performance": {
-    "one_month": -13.35,
-    "three_months": -22.14,
-    "six_months": -27.95,
-    "one_year": -39.46,
+    "one_month": -4.34,
+    "three_months": -15.58,
+    "six_months": -22.51,
+    "one_year": -36.99,
     "three_years": null,
-    "since_inception": -37.84,
-    "as_of": "2026-12-07",
+    "since_inception": -35.65,
+    "as_of": "2026-12-14",
     "scale_billion": 1,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.25,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:45",
-  "fetched_at_ms": 1796699805729,
+  "fetched_at": "2026-12-15 15:31:38",
+  "fetched_at_ms": 1797319898632,
   "sources": {
     "performance": "https://fund.eastmoney.com/024149.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_024149.html"

@@ -2,13 +2,13 @@
   "code": "017030",
   "name": "国泰标普500ETF发起联接",
   "performance": {
-    "one_month": -4.93,
-    "three_months": -6.04,
-    "six_months": -4.89,
-    "one_year": 2.32,
-    "three_years": 42.01,
-    "since_inception": 61.13,
-    "as_of": "2026-12-04",
+    "one_month": -6.94,
+    "three_months": -8.06,
+    "six_months": -5.37,
+    "one_year": -1.28,
+    "three_years": 36.14,
+    "since_inception": 56.38,
+    "as_of": "2026-12-11",
     "scale_billion": 0.58,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.3,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:37",
-  "fetched_at_ms": 1796699797964,
+  "fetched_at": "2026-12-15 15:31:34",
+  "fetched_at_ms": 1797319894130,
   "sources": {
     "performance": "https://fund.eastmoney.com/017030.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_017030.html"

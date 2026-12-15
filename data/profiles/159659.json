@@ -2,13 +2,13 @@
   "code": "159659",
   "name": "纳斯达克100ETF招商",
   "performance": {
-    "one_month": -5.57,
-    "three_months": -9.93,
-    "six_months": -12.86,
-    "one_year": -0.18,
-    "three_years": 55.79,
-    "since_inception": 94.24,
-    "as_of": "2026-12-04",
+    "one_month": -7.35,
+    "three_months": -11.23,
+    "six_months": -11.84,
+    "one_year": -2.61,
+    "three_years": 49.58,
+    "since_inception": 90.17,
+    "as_of": "2026-12-11",
     "scale_billion": 102.74,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:50",
-  "fetched_at_ms": 1796699810159,
+  "fetched_at": "2026-12-15 15:31:42",
+  "fetched_at_ms": 1797319902595,
   "sources": {
     "performance": "https://fund.eastmoney.com/159659.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_159659.html"

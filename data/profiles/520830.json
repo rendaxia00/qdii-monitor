@@ -2,13 +2,13 @@
   "code": "520830",
   "name": "沙特ETF华泰柏瑞",
   "performance": {
-    "one_month": 1.44,
-    "three_months": -7.72,
-    "six_months": -7.25,
-    "one_year": -6.69,
+    "one_month": -1.59,
+    "three_months": -7.93,
+    "six_months": -8.06,
+    "one_year": -8.11,
     "three_years": null,
-    "since_inception": -16.24,
-    "as_of": "2026-12-04",
+    "since_inception": -16.62,
+    "as_of": "2026-12-11",
     "scale_billion": 8.88,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:55",
-  "fetched_at_ms": 1796699815854,
+  "fetched_at": "2026-12-15 15:31:49",
+  "fetched_at_ms": 1797319909328,
   "sources": {
     "performance": "https://fund.eastmoney.com/520830.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_520830.html"

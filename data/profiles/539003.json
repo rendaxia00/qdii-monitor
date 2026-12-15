@@ -2,13 +2,13 @@
   "code": "539003",
   "name": "建信富时100指数",
   "performance": {
-    "one_month": -1.69,
-    "three_months": -3,
-    "six_months": 1.32,
-    "one_year": 5.71,
-    "three_years": 44.26,
-    "since_inception": 52.82,
-    "as_of": "2026-12-04",
+    "one_month": -3.05,
+    "three_months": -3.31,
+    "six_months": 0.57,
+    "one_year": 3.69,
+    "three_years": 43,
+    "since_inception": 50.17,
+    "as_of": "2026-12-11",
     "scale_billion": 9.39,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:57",
-  "fetched_at_ms": 1796699817745,
+  "fetched_at": "2026-12-15 15:31:47",
+  "fetched_at_ms": 1797319907191,
   "sources": {
     "performance": "https://fund.eastmoney.com/539003.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_539003.html"

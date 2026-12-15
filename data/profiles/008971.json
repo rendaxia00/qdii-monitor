@@ -2,13 +2,13 @@
   "code": "008971",
   "name": "大成纳斯达克100ETF联接",
   "performance": {
-    "one_month": -6.07,
-    "three_months": -11.02,
-    "six_months": -14.6,
-    "one_year": -2.94,
-    "three_years": 46.33,
-    "since_inception": 52.09,
-    "as_of": "2026-12-04",
+    "one_month": -7.85,
+    "three_months": -12.39,
+    "six_months": -13.49,
+    "one_year": -5.35,
+    "three_years": 39.61,
+    "since_inception": 48.77,
+    "as_of": "2026-12-11",
     "scale_billion": 11.15,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.3,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:34",
-  "fetched_at_ms": 1796699794343,
+  "fetched_at": "2026-12-15 15:31:29",
+  "fetched_at_ms": 1797319889706,
   "sources": {
     "performance": "https://fund.eastmoney.com/008971.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_008971.html"

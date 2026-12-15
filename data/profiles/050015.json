@@ -1,14 +1,14 @@
 {
   "code": "050015",
-  "name": "博时大中华亚太精选",
+  "name": "博时大中华亚太精选股票",
   "performance": {
-    "one_month": -3.81,
-    "three_months": -17.98,
-    "six_months": -26.02,
-    "one_year": 0.93,
-    "three_years": 36.6,
-    "since_inception": 16.39,
-    "as_of": "2026-12-04",
+    "one_month": -13.67,
+    "three_months": -23.48,
+    "six_months": -26.34,
+    "one_year": -8.06,
+    "three_years": 28.22,
+    "since_inception": 7.6,
+    "as_of": "2026-12-11",
     "scale_billion": 1.55,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "QDII-普通股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:47",
-  "fetched_at_ms": 1796699807951,
+  "fetched_at": "2026-12-15 15:31:40",
+  "fetched_at_ms": 1797319900359,
   "sources": {
     "performance": "https://fund.eastmoney.com/050015.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_050015.html"

@@ -2,13 +2,13 @@
   "code": "520920",
   "name": "天弘恒生科技ETF",
   "performance": {
-    "one_month": -14.77,
-    "three_months": -24.11,
-    "six_months": -29.99,
-    "one_year": -42.17,
+    "one_month": -5.29,
+    "three_months": -17.3,
+    "six_months": -24.55,
+    "one_year": -39.66,
     "three_years": null,
-    "since_inception": -48.94,
-    "as_of": "2026-12-07",
+    "since_inception": -47.03,
+    "as_of": "2026-12-14",
     "scale_billion": 121.3,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:55",
-  "fetched_at_ms": 1796699815741,
+  "fetched_at": "2026-12-15 15:31:47",
+  "fetched_at_ms": 1797319907588,
   "sources": {
     "performance": "https://fund.eastmoney.com/520920.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_520920.html"

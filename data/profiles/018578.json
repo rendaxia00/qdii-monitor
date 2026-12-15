@@ -2,13 +2,13 @@
   "code": "018578",
   "name": "摩根恒生科技ETF发起式联接",
   "performance": {
-    "one_month": -13.45,
-    "three_months": -22.3,
-    "six_months": -28.09,
-    "one_year": -39.7,
-    "three_years": -11.98,
-    "since_inception": -21.82,
-    "as_of": "2026-12-07",
+    "one_month": -4.42,
+    "three_months": -15.82,
+    "six_months": -22.91,
+    "one_year": -37.25,
+    "three_years": -8.59,
+    "since_inception": -19.06,
+    "as_of": "2026-12-14",
     "scale_billion": 2.4,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.3,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:39",
-  "fetched_at_ms": 1796699799129,
+  "fetched_at": "2026-12-15 15:31:35",
+  "fetched_at_ms": 1797319895299,
   "sources": {
     "performance": "https://fund.eastmoney.com/018578.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_018578.html"

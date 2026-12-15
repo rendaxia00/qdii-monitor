@@ -2,13 +2,13 @@
   "code": "023763",
   "name": "华夏恒生科技ETF发起式联接",
   "performance": {
-    "one_month": -13.99,
-    "three_months": -22.82,
-    "six_months": -28.62,
-    "one_year": -40.72,
+    "one_month": -4.91,
+    "three_months": -16.23,
+    "six_months": -23.28,
+    "one_year": -38.24,
     "three_years": null,
-    "since_inception": -39.42,
-    "as_of": "2026-12-07",
+    "since_inception": -37.23,
+    "as_of": "2026-12-14",
     "scale_billion": 3.41,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.2,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:44",
-  "fetched_at_ms": 1796699804831,
+  "fetched_at": "2026-12-15 15:31:38",
+  "fetched_at_ms": 1797319898630,
   "sources": {
     "performance": "https://fund.eastmoney.com/023763.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_023763.html"

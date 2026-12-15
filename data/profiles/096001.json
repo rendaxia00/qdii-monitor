@@ -2,13 +2,13 @@
   "code": "096001",
   "name": "大成标普500等权重指数",
   "performance": {
-    "one_month": -1.61,
-    "three_months": -0.34,
-    "six_months": 3.03,
-    "one_year": 9.03,
-    "three_years": 35.99,
-    "since_inception": 303.34,
-    "as_of": "2026-12-04",
+    "one_month": -4.56,
+    "three_months": -1.81,
+    "six_months": 0.21,
+    "one_year": 3.97,
+    "three_years": 30.29,
+    "since_inception": 290.18,
+    "as_of": "2026-12-11",
     "scale_billion": 8.83,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:48",
-  "fetched_at_ms": 1796699808424,
+  "fetched_at": "2026-12-15 15:31:40",
+  "fetched_at_ms": 1797319900697,
   "sources": {
     "performance": "https://fund.eastmoney.com/096001.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_096001.html"

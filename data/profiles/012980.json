@@ -2,13 +2,13 @@
   "code": "012980",
   "name": "大成恒生科技ETF发起式联接C",
   "performance": {
-    "one_month": -13.74,
-    "three_months": -22.8,
-    "six_months": -28.86,
-    "one_year": -40.81,
-    "three_years": -15.24,
-    "since_inception": -45.44,
-    "as_of": "2026-12-07",
+    "one_month": -4.58,
+    "three_months": -16.21,
+    "six_months": -23.54,
+    "one_year": -38.37,
+    "three_years": -11.8,
+    "since_inception": -43.51,
+    "as_of": "2026-12-14",
     "scale_billion": 16.04,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.4,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:34",
-  "fetched_at_ms": 1796699794969,
+  "fetched_at": "2026-12-15 15:31:31",
+  "fetched_at_ms": 1797319891375,
   "sources": {
     "performance": "https://fund.eastmoney.com/012980.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_012980.html"

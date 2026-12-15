@@ -2,13 +2,13 @@
   "code": "022664",
   "name": "华泰柏瑞纳斯达克100ETF发起式联接",
   "performance": {
-    "one_month": -5.26,
-    "three_months": -9.29,
-    "six_months": -12.25,
-    "one_year": -0.45,
+    "one_month": -7.06,
+    "three_months": -10.55,
+    "six_months": -11.33,
+    "one_year": -2.77,
     "three_years": null,
-    "since_inception": 14.53,
-    "as_of": "2026-12-04",
+    "since_inception": 12.22,
+    "as_of": "2026-12-11",
     "scale_billion": 0.62,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.1,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:43",
-  "fetched_at_ms": 1796699803581,
+  "fetched_at": "2026-12-15 15:31:38",
+  "fetched_at_ms": 1797319898093,
   "sources": {
     "performance": "https://fund.eastmoney.com/022664.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_022664.html"

@@ -2,13 +2,13 @@
   "code": "513800",
   "name": "日本东证指数ETF南方",
   "performance": {
-    "one_month": 2.53,
-    "three_months": -8.35,
-    "six_months": -3.04,
-    "one_year": 6.91,
-    "three_years": 45.5,
-    "since_inception": 80.15,
-    "as_of": "2026-12-07",
+    "one_month": -4.38,
+    "three_months": -10.23,
+    "six_months": -3.25,
+    "one_year": 3.09,
+    "three_years": 40.67,
+    "since_inception": 76.58,
+    "as_of": "2026-12-14",
     "scale_billion": 20.16,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:54",
-  "fetched_at_ms": 1796699814770,
+  "fetched_at": "2026-12-15 15:31:46",
+  "fetched_at_ms": 1797319906402,
   "sources": {
     "performance": "https://fund.eastmoney.com/513800.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_513800.html"

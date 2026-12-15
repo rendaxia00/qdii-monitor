@@ -2,13 +2,13 @@
   "code": "023034",
   "name": "中欧恒生科技指数发起",
   "performance": {
-    "one_month": -13.69,
-    "three_months": -22.43,
-    "six_months": -28.54,
-    "one_year": -40.22,
+    "one_month": -4.74,
+    "three_months": -16.13,
+    "six_months": -23.24,
+    "one_year": -37.78,
     "three_years": null,
-    "since_inception": -30.46,
-    "as_of": "2026-12-07",
+    "since_inception": -28.04,
+    "as_of": "2026-12-14",
     "scale_billion": 1.03,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:43",
-  "fetched_at_ms": 1796699803602,
+  "fetched_at": "2026-12-15 15:31:38",
+  "fetched_at_ms": 1797319898118,
   "sources": {
     "performance": "https://fund.eastmoney.com/023034.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_023034.html"

@@ -2,13 +2,13 @@
   "code": "019173",
   "name": "摩根纳斯达克100指数",
   "performance": {
-    "one_month": -5.2,
-    "three_months": -9.39,
-    "six_months": -12.25,
-    "one_year": -0.01,
-    "three_years": 51.04,
-    "since_inception": 57.58,
-    "as_of": "2026-12-04",
+    "one_month": -6.83,
+    "three_months": -10.58,
+    "six_months": -11.24,
+    "one_year": -2.26,
+    "three_years": 44.87,
+    "since_inception": 54.55,
+    "as_of": "2026-12-11",
     "scale_billion": 11.09,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.3,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-08 11:16:39",
-  "fetched_at_ms": 1796699799400,
+  "fetched_at": "2026-12-15 15:31:35",
+  "fetched_at_ms": 1797319895159,
   "sources": {
     "performance": "https://fund.eastmoney.com/019173.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_019173.html"
