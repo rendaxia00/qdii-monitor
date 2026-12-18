@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 11:17:12",
+  "generated_at": "2026-12-18 15:31:35",
   "as_of": "2026-12-18",
   "sources": {
     "direct": {
@@ -27,10 +27,10 @@
   },
   "stats": {
     "total": 195,
-    "open": 50,
-    "limited": 52,
+    "open": 48,
+    "limited": 55,
     "suspended": 51,
-    "closed": 42,
+    "closed": 41,
     "on_exchange": 42,
     "sum_distribution_limit": 93857015,
     "sum_direct_limit": 83810970,
@@ -4342,7 +4342,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.07,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4367,7 +4367,7 @@
       "name": "天弘纳斯达克100指数发起(QDII)T",
       "topic": "纳斯达克100",
       "index_key": "nasdaq100",
-      "status": "开放申购",
+      "status": "限大额",
       "direct_status": null,
       "redeem": "开放赎回",
       "limit_amount": null,
@@ -4380,7 +4380,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.6,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -4405,7 +4405,7 @@
       "name": "天弘越南市场股票发起(QDII)T",
       "topic": "越南",
       "index_key": "vietnam",
-      "status": "开放申购",
+      "status": "限大额",
       "direct_status": null,
       "redeem": "开放赎回",
       "limit_amount": null,
@@ -4456,7 +4456,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.16,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4494,7 +4494,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.03,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4532,7 +4532,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.65,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4570,7 +4570,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.76,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -4608,7 +4608,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.1,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4646,7 +4646,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 10.54,
+      "tracking_error": null,
       "track_target": "富时亚太低碳精选指数",
       "performance": {
         "one_month": null,
@@ -4684,7 +4684,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 4.15,
+      "tracking_error": null,
       "track_target": "法兰克福DAX指数",
       "performance": {
         "one_month": null,
@@ -4722,7 +4722,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 6.73,
+      "tracking_error": null,
       "track_target": "东京日经225指数",
       "performance": {
         "one_month": null,
@@ -4760,7 +4760,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 4.24,
+      "tracking_error": null,
       "track_target": "法国CAC40指数",
       "performance": {
         "one_month": null,
@@ -4798,7 +4798,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 0.98,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -4836,7 +4836,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.76,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4874,7 +4874,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.01,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -4912,7 +4912,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.93,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -5026,7 +5026,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.28,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -5102,7 +5102,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 4.85,
+      "tracking_error": null,
       "track_target": "伦敦富时100指数",
       "performance": {
         "one_month": null,
@@ -5140,7 +5140,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.11,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -5165,7 +5165,7 @@
       "name": "天弘标普500发起(QDII-FOF)T",
       "topic": "标普500",
       "index_key": "sp500",
-      "status": "开放申购",
+      "status": "限大额",
       "direct_status": null,
       "redeem": "开放赎回",
       "limit_amount": null,
@@ -5216,7 +5216,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.01,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -5241,9 +5241,9 @@
       "name": "大成恒生科技ETF发起式联接T",
       "topic": "恒生科技",
       "index_key": "hsi-tech",
-      "status": "封闭期",
+      "status": "开放申购",
       "direct_status": null,
-      "redeem": null,
+      "redeem": "开放赎回",
       "limit_amount": null,
       "limit_source": null,
       "purchasable": false,
@@ -5330,7 +5330,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.91,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -5368,7 +5368,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.51,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -5406,7 +5406,7 @@
       "channel_note": null,
       "limit_group": "AN202612041832352834",
       "on_exchange": false,
-      "tracking_error": 1.69,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
