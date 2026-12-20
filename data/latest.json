@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19 11:16:33",
-  "as_of": "2026-12-19",
+  "generated_at": "2026-12-20 11:16:51",
+  "as_of": "2026-12-20",
   "sources": {
     "direct": {
       "name": "东方财富基金公告 + 本地基金目录",
       "url": "https://fund.eastmoney.com/gonggao/",
-      "as_of": "2026-12-19"
+      "as_of": "2026-12-20"
     },
     "distribution": {
       "name": "天天基金 基金档案页",
       "url": "https://fund.eastmoney.com/",
-      "as_of": "2026-12-19"
+      "as_of": "2026-12-20"
     }
   },
   "declared": {
@@ -4304,7 +4304,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": null,
+      "tracking_error": 1.62,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -4380,7 +4380,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.6,
+      "tracking_error": 1.61,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -4532,7 +4532,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.65,
+      "tracking_error": 2.64,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4646,7 +4646,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 10.54,
+      "tracking_error": 10.55,
       "track_target": "富时亚太低碳精选指数",
       "performance": {
         "one_month": null,
@@ -4684,7 +4684,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 4.15,
+      "tracking_error": 4.2,
       "track_target": "法兰克福DAX指数",
       "performance": {
         "one_month": null,
@@ -4722,7 +4722,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": null,
+      "tracking_error": 6.73,
       "track_target": "东京日经225指数",
       "performance": {
         "one_month": null,
@@ -4760,7 +4760,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 4.24,
+      "tracking_error": 4.28,
       "track_target": "法国CAC40指数",
       "performance": {
         "one_month": null,
@@ -4836,7 +4836,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": null,
+      "tracking_error": 1.76,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -4988,7 +4988,7 @@
       "channel_note": "公告原文：代销 10元；直销 50元",
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.27,
+      "tracking_error": 2.29,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -5026,7 +5026,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.28,
+      "tracking_error": 2.29,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -5102,7 +5102,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 4.85,
+      "tracking_error": 4.86,
       "track_target": "伦敦富时100指数",
       "performance": {
         "one_month": null,
@@ -5254,7 +5254,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": null,
+      "tracking_error": 1.97,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -5292,7 +5292,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.27,
+      "tracking_error": 1.28,
       "track_target": "标准普尔500指数",
       "performance": {
         "one_month": null,
@@ -5330,7 +5330,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 2.91,
+      "tracking_error": 2.94,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -5368,7 +5368,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.51,
+      "tracking_error": 1.52,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -5406,7 +5406,7 @@
       "channel_note": null,
       "limit_group": "AN202612041832352834",
       "on_exchange": false,
-      "tracking_error": 1.69,
+      "tracking_error": 1.7,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -7482,22 +7482,7 @@
   "collect_errors": [
     {
       "stage": "announcement-list",
-      "code": "004243",
-      "error": "fetch failed"
-    },
-    {
-      "stage": "announcement-list",
-      "code": "012860",
-      "error": "fetch failed"
-    },
-    {
-      "stage": "announcement-list",
-      "code": "018064",
-      "error": "fetch failed"
-    },
-    {
-      "stage": "announcement-list",
-      "code": "021189",
+      "code": "000614",
       "error": "fetch failed"
     }
   ]
