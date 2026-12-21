@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20 11:16:51",
-  "as_of": "2026-12-20",
+  "generated_at": "2026-12-21 11:16:34",
+  "as_of": "2026-12-21",
   "sources": {
     "direct": {
       "name": "东方财富基金公告 + 本地基金目录",
       "url": "https://fund.eastmoney.com/gonggao/",
-      "as_of": "2026-12-20"
+      "as_of": "2026-12-21"
     },
     "distribution": {
       "name": "天天基金 基金档案页",
       "url": "https://fund.eastmoney.com/",
-      "as_of": "2026-12-20"
+      "as_of": "2026-12-21"
     }
   },
   "declared": {
@@ -27,10 +27,10 @@
   },
   "stats": {
     "total": 195,
-    "open": 50,
+    "open": 46,
     "limited": 55,
-    "suspended": 49,
-    "closed": 41,
+    "suspended": 54,
+    "closed": 40,
     "on_exchange": 42,
     "sum_distribution_limit": 93857015,
     "sum_direct_limit": 83810970,
@@ -4671,9 +4671,9 @@
       "name": "华安德国(DAX)联接(QDII)T",
       "topic": "德国DAX",
       "index_key": "germany",
-      "status": "开放申购",
+      "status": "暂停申购",
       "direct_status": null,
-      "redeem": "开放赎回",
+      "redeem": "暂停赎回",
       "limit_amount": null,
       "limit_source": null,
       "purchasable": false,
@@ -4684,7 +4684,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 4.2,
+      "tracking_error": null,
       "track_target": "法兰克福DAX指数",
       "performance": {
         "one_month": null,
@@ -4709,9 +4709,9 @@
       "name": "华安三菱日联日经225ETF发起式联接(QDII)T",
       "topic": "日本股市",
       "index_key": "japan",
-      "status": "开放申购",
+      "status": "暂停申购",
       "direct_status": null,
-      "redeem": "开放赎回",
+      "redeem": "暂停赎回",
       "limit_amount": null,
       "limit_source": null,
       "purchasable": false,
@@ -4722,7 +4722,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 6.73,
+      "tracking_error": null,
       "track_target": "东京日经225指数",
       "performance": {
         "one_month": null,
@@ -4747,9 +4747,9 @@
       "name": "华安法国CAC40ETF发起式联接(QDII)T",
       "topic": "法国CAC40",
       "index_key": "france",
-      "status": "开放申购",
+      "status": "暂停申购",
       "direct_status": null,
-      "redeem": "开放赎回",
+      "redeem": "暂停赎回",
       "limit_amount": null,
       "limit_source": null,
       "purchasable": false,
@@ -4760,7 +4760,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 4.28,
+      "tracking_error": null,
       "track_target": "法国CAC40指数",
       "performance": {
         "one_month": null,
@@ -4785,9 +4785,9 @@
       "name": "华安纳斯达克100ETF联接(QDII)T",
       "topic": "纳斯达克100",
       "index_key": "nasdaq100",
-      "status": null,
+      "status": "暂停申购",
       "direct_status": null,
-      "redeem": null,
+      "redeem": "暂停赎回",
       "limit_amount": null,
       "limit_source": null,
       "purchasable": false,
@@ -4798,7 +4798,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 0.98,
+      "tracking_error": null,
       "track_target": "纳斯达克100指数",
       "performance": {
         "one_month": null,
@@ -4823,9 +4823,9 @@
       "name": "华安恒生科技ETF发起式联接(QDII)T",
       "topic": "恒生科技",
       "index_key": "hsi-tech",
-      "status": "开放申购",
+      "status": "暂停申购",
       "direct_status": null,
-      "redeem": "开放赎回",
+      "redeem": "暂停赎回",
       "limit_amount": null,
       "limit_source": null,
       "purchasable": false,
@@ -4836,7 +4836,7 @@
       "channel_note": null,
       "limit_group": null,
       "on_exchange": false,
-      "tracking_error": 1.76,
+      "tracking_error": null,
       "track_target": "恒生科技指数",
       "performance": {
         "one_month": null,
@@ -7479,11 +7479,5 @@
       "fund_url": "https://fund.eastmoney.com/539003.html"
     }
   ],
-  "collect_errors": [
-    {
-      "stage": "announcement-list",
-      "code": "000614",
-      "error": "fetch failed"
-    }
-  ]
+  "collect_errors": []
 }
