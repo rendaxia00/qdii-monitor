@@ -1696,16 +1696,66 @@
         "combined_share_limit": false,
         "confidence": "high"
       }
+    },
+    "AN202612221832969144": {
+      "parsed_at": "2026-12-22T03:15:49.327Z",
+      "parser_version": 2,
+      "fund_codes": [
+        "012804",
+        "012805",
+        "022005",
+        "030960"
+      ],
+      "patch": {
+        "id": "AN202612221832969144",
+        "title": "广发基金管理有限公司关于旗下部分基金2026年12月24日至2026年12月25日暂停申购赎回等业务的公告",
+        "publish_date": "2026-12-22",
+        "effective_date": "2026-12-22",
+        "status": "暂停申购",
+        "direct_amount": null,
+        "distribution_amount": null,
+        "direct_specified": false,
+        "distribution_specified": false,
+        "generic_specified": false,
+        "channel_split": false,
+        "channel_ratio": null,
+        "combined_share_limit": false,
+        "confidence": "high"
+      }
+    },
+    "AN202612221832966982": {
+      "parsed_at": "2026-12-22T03:15:58.235Z",
+      "parser_version": 2,
+      "fund_codes": [
+        "027765",
+        "027766"
+      ],
+      "patch": {
+        "id": "AN202612221832966982",
+        "title": "关于嘉实恒生科技交易型开放式指数证券投资基金发起式联接基金(QDII)2026年12月24日、12月25日暂停申购、赎回及定期定额投资业务的公告",
+        "publish_date": "2026-12-22",
+        "effective_date": "2026-12-24",
+        "status": "暂停申购",
+        "direct_amount": null,
+        "distribution_amount": null,
+        "direct_specified": false,
+        "distribution_specified": false,
+        "generic_specified": false,
+        "channel_split": false,
+        "channel_ratio": null,
+        "combined_share_limit": false,
+        "confidence": "high"
+      }
     }
   },
   "baseline_as_of": "2026-09-24",
-  "updated_at": "2026-12-21T07:31:35.419Z",
+  "updated_at": "2026-12-22T03:16:02.053Z",
   "last_scan": {
-    "as_of": "2026-12-21",
-    "scanned": 153,
-    "parsed": 0,
+    "as_of": "2026-12-22",
+    "scanned": 152,
+    "parsed": 2,
     "discovered": 0,
-    "errors": 0
+    "errors": 1
   },
   "discovered_funds": [
     {
