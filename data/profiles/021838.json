@@ -2,13 +2,13 @@
   "code": "021838",
   "name": "嘉实纳斯达克100ETF发起联接",
   "performance": {
-    "one_month": -6.86,
-    "three_months": -10.43,
-    "six_months": -10.89,
-    "one_year": -1.59,
+    "one_month": 10.92,
+    "three_months": -8.28,
+    "six_months": -8.59,
+    "one_year": 5.63,
     "three_years": null,
-    "since_inception": 21.6,
-    "as_of": "2026-12-11",
+    "since_inception": 28.58,
+    "as_of": "2026-12-21",
     "scale_billion": 0.24,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.1,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:37",
-  "fetched_at_ms": 1797319897496,
+  "fetched_at": "2026-12-23 11:16:41",
+  "fetched_at_ms": 1797995801192,
   "sources": {
     "performance": "https://fund.eastmoney.com/021838.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_021838.html"

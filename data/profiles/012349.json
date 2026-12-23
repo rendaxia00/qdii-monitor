@@ -2,13 +2,13 @@
   "code": "012349",
   "name": "天弘恒生科技ETF联接C",
   "performance": {
-    "one_month": -4.97,
-    "three_months": -16.44,
-    "six_months": -23.5,
-    "one_year": -38.49,
-    "three_years": -8.98,
-    "since_inception": -51.27,
-    "as_of": "2026-12-14",
+    "one_month": 0.29,
+    "three_months": -20.17,
+    "six_months": -22.85,
+    "one_year": -38.65,
+    "three_years": -7.34,
+    "since_inception": -52.4,
+    "as_of": "2026-12-22",
     "scale_billion": 75.84,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.2,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:29",
-  "fetched_at_ms": 1797319889946,
+  "fetched_at": "2026-12-23 11:16:34",
+  "fetched_at_ms": 1797995794640,
   "sources": {
     "performance": "https://fund.eastmoney.com/012349.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_012349.html"

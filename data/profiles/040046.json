@@ -2,13 +2,13 @@
   "code": "040046",
   "name": "华安纳斯达克100ETF联接",
   "performance": {
-    "one_month": -7.36,
-    "three_months": -11.35,
-    "six_months": -12.77,
-    "one_year": -3.66,
-    "three_years": 43.37,
-    "since_inception": 622.29,
-    "as_of": "2026-12-11",
+    "one_month": 11.46,
+    "three_months": -8.99,
+    "six_months": -10.25,
+    "one_year": 3.83,
+    "three_years": 47.57,
+    "since_inception": 666.49,
+    "as_of": "2026-12-21",
     "scale_billion": 63.39,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:40",
-  "fetched_at_ms": 1797319900076,
+  "fetched_at": "2026-12-23 11:16:44",
+  "fetched_at_ms": 1797995804488,
   "sources": {
     "performance": "https://fund.eastmoney.com/040046.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_040046.html"

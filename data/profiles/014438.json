@@ -2,13 +2,13 @@
   "code": "014438",
   "name": "博时恒生科技ETF发起式联接",
   "performance": {
-    "one_month": -4.94,
-    "three_months": -16.35,
-    "six_months": -23.39,
-    "one_year": -37.92,
-    "three_years": -8.95,
-    "since_inception": -33.85,
-    "as_of": "2026-12-14",
+    "one_month": 0.39,
+    "three_months": -20.03,
+    "six_months": -22.73,
+    "one_year": -38.11,
+    "three_years": -7.33,
+    "since_inception": -35.36,
+    "as_of": "2026-12-22",
     "scale_billion": 7.85,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:33",
-  "fetched_at_ms": 1797319893790,
+  "fetched_at": "2026-12-23 11:16:36",
+  "fetched_at_ms": 1797995796298,
   "sources": {
     "performance": "https://fund.eastmoney.com/014438.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_014438.html"

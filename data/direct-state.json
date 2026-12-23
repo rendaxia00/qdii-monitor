@@ -1746,14 +1746,39 @@
         "combined_share_limit": false,
         "confidence": "high"
       }
+    },
+    "AN202612221832994487": {
+      "parsed_at": "2026-12-23T03:15:49.309Z",
+      "parser_version": 2,
+      "fund_codes": [
+        "004243",
+        "019710",
+        "162719"
+      ],
+      "patch": {
+        "id": "AN202612221832994487",
+        "title": "关于广发道琼斯美国石油开发与生产指数证券投资基金(QDII-LOF)暂停申购(含转换转入、定期定额和不定额投资)及赎回(含转换转出)业务的公告",
+        "publish_date": "2026-12-23",
+        "effective_date": "2026-12-25",
+        "status": "暂停申购",
+        "direct_amount": null,
+        "distribution_amount": null,
+        "direct_specified": false,
+        "distribution_specified": false,
+        "generic_specified": false,
+        "channel_split": false,
+        "channel_ratio": null,
+        "combined_share_limit": false,
+        "confidence": "high"
+      }
     }
   },
   "baseline_as_of": "2026-09-24",
-  "updated_at": "2026-12-22T07:31:09.353Z",
+  "updated_at": "2026-12-23T03:16:04.940Z",
   "last_scan": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "scanned": 153,
-    "parsed": 0,
+    "parsed": 1,
     "discovered": 0,
     "errors": 0
   },

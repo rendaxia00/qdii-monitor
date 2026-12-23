@@ -2,13 +2,13 @@
   "code": "012979",
   "name": "大成恒生科技ETF发起式联接A",
   "performance": {
-    "one_month": -4.55,
-    "three_months": -16.12,
-    "six_months": -23.38,
-    "one_year": -38.11,
-    "three_years": -11.02,
-    "since_inception": -42.49,
-    "as_of": "2026-12-14",
+    "one_month": 0.79,
+    "three_months": -19.85,
+    "six_months": -22.71,
+    "one_year": -38.3,
+    "three_years": -9.61,
+    "since_inception": -43.82,
+    "as_of": "2026-12-22",
     "scale_billion": 21.19,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:31",
-  "fetched_at_ms": 1797319891317,
+  "fetched_at": "2026-12-23 11:16:35",
+  "fetched_at_ms": 1797995795532,
   "sources": {
     "performance": "https://fund.eastmoney.com/012979.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_012979.html"

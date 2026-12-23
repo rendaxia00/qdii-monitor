@@ -2,13 +2,13 @@
   "code": "520590",
   "name": "恒生科技ETF鹏华",
   "performance": {
-    "one_month": -5.11,
-    "three_months": -17.03,
-    "six_months": -24.34,
-    "one_year": -39.3,
+    "one_month": 0.49,
+    "three_months": -20.84,
+    "six_months": -23.72,
+    "one_year": -39.54,
     "three_years": null,
-    "since_inception": -38.53,
-    "as_of": "2026-12-14",
+    "since_inception": -40.01,
+    "as_of": "2026-12-22",
     "scale_billion": 1.61,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:46",
-  "fetched_at_ms": 1797319906854,
+  "fetched_at": "2026-12-23 11:16:50",
+  "fetched_at_ms": 1797995810423,
   "sources": {
     "performance": "https://fund.eastmoney.com/520590.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_520590.html"

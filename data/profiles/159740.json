@@ -2,13 +2,13 @@
   "code": "159740",
   "name": "恒生科技ETF大成",
   "performance": {
-    "one_month": -4.99,
-    "three_months": -16.97,
-    "six_months": -24.31,
-    "one_year": -39.4,
-    "three_years": -8.98,
-    "since_inception": -55.08,
-    "as_of": "2026-12-14",
+    "one_month": 0.67,
+    "three_months": -20.81,
+    "six_months": -23.65,
+    "one_year": -39.6,
+    "three_years": -7.27,
+    "since_inception": -56.15,
+    "as_of": "2026-12-22",
     "scale_billion": 140.6,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:42",
-  "fetched_at_ms": 1797319902548,
+  "fetched_at": "2026-12-23 11:16:46",
+  "fetched_at_ms": 1797995806345,
   "sources": {
     "performance": "https://fund.eastmoney.com/159740.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_159740.html"

@@ -2,13 +2,13 @@
   "code": "022647",
   "name": "华安恒生科技ETF发起式联接",
   "performance": {
-    "one_month": -4.69,
-    "three_months": -16.16,
-    "six_months": -23.38,
-    "one_year": -38.3,
+    "one_month": 0.67,
+    "three_months": -19.83,
+    "six_months": -22.61,
+    "one_year": -38.42,
     "three_years": null,
-    "since_inception": -23.15,
-    "as_of": "2026-12-14",
+    "since_inception": -24.88,
+    "as_of": "2026-12-22",
     "scale_billion": 0.41,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.01,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:37",
-  "fetched_at_ms": 1797319897978,
+  "fetched_at": "2026-12-23 11:16:41",
+  "fetched_at_ms": 1797995801674,
   "sources": {
     "performance": "https://fund.eastmoney.com/022647.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_022647.html"

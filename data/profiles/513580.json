@@ -2,13 +2,13 @@
   "code": "513580",
   "name": "恒生科技ETF华安",
   "performance": {
-    "one_month": -4.99,
-    "three_months": -17,
-    "six_months": -24.25,
-    "one_year": -39.38,
-    "three_years": -9.26,
-    "since_inception": -54.73,
-    "as_of": "2026-12-14",
+    "one_month": 0.68,
+    "three_months": -20.83,
+    "six_months": -23.59,
+    "one_year": -39.57,
+    "three_years": -7.51,
+    "since_inception": -55.81,
+    "as_of": "2026-12-22",
     "scale_billion": 32.35,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:46",
-  "fetched_at_ms": 1797319906245,
+  "fetched_at": "2026-12-23 11:16:49",
+  "fetched_at_ms": 1797995809481,
   "sources": {
     "performance": "https://fund.eastmoney.com/513580.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_513580.html"

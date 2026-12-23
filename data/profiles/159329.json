@@ -2,13 +2,13 @@
   "code": "159329",
   "name": "沙特ETF南方",
   "performance": {
-    "one_month": -1.6,
-    "three_months": -7.93,
-    "six_months": -8.04,
-    "one_year": -8.04,
+    "one_month": -2.46,
+    "three_months": -6.92,
+    "six_months": -11.07,
+    "one_year": -7.64,
     "three_years": null,
-    "since_inception": -15.52,
-    "as_of": "2026-12-11",
+    "since_inception": -17.45,
+    "as_of": "2026-12-21",
     "scale_billion": 10.12,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:40",
-  "fetched_at_ms": 1797319900933,
+  "fetched_at": "2026-12-23 11:16:45",
+  "fetched_at_ms": 1797995805113,
   "sources": {
     "performance": "https://fund.eastmoney.com/159329.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_159329.html"

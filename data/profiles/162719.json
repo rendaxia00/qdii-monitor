@@ -2,13 +2,13 @@
   "code": "162719",
   "name": "广发道琼斯石油指数人民币A",
   "performance": {
-    "one_month": -9.82,
-    "three_months": -14.23,
-    "six_months": 3.49,
-    "one_year": 17.24,
-    "three_years": 23.61,
-    "since_inception": 172.74,
-    "as_of": "2026-12-11",
+    "one_month": -1.43,
+    "three_months": -7.64,
+    "six_months": 13.09,
+    "one_year": 28.54,
+    "three_years": 22.26,
+    "since_inception": 181.3,
+    "as_of": "2026-12-21",
     "scale_billion": 5.17,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:44",
-  "fetched_at_ms": 1797319904262,
+  "fetched_at": "2026-12-23 11:16:47",
+  "fetched_at_ms": 1797995807465,
   "sources": {
     "performance": "https://fund.eastmoney.com/162719.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_162719.html"

@@ -2,13 +2,13 @@
   "code": "050025",
   "name": "博时标普500ETF联接A",
   "performance": {
-    "one_month": -7,
-    "three_months": -8.05,
-    "six_months": -5.46,
-    "one_year": -2.25,
-    "three_years": 40.67,
-    "since_inception": 438.26,
-    "as_of": "2026-12-11",
+    "one_month": 6.03,
+    "three_months": -5.47,
+    "six_months": -3.13,
+    "one_year": 2.64,
+    "three_years": 42.73,
+    "since_inception": 458.99,
+    "as_of": "2026-12-21",
     "scale_billion": 63.48,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:40",
-  "fetched_at_ms": 1797319900408,
+  "fetched_at": "2026-12-23 11:16:44",
+  "fetched_at_ms": 1797995804445,
   "sources": {
     "performance": "https://fund.eastmoney.com/050025.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_050025.html"

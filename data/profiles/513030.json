@@ -2,13 +2,13 @@
   "code": "513030",
   "name": "德国ETF华安",
   "performance": {
-    "one_month": -8.37,
-    "three_months": -8.86,
-    "six_months": -4.09,
-    "one_year": -10.1,
-    "three_years": 32.17,
-    "since_inception": 66.54,
-    "as_of": "2026-12-11",
+    "one_month": 1.39,
+    "three_months": -6.46,
+    "six_months": -5.85,
+    "one_year": -9.09,
+    "three_years": 32.82,
+    "since_inception": 68.41,
+    "as_of": "2026-12-21",
     "scale_billion": 18.18,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:45",
-  "fetched_at_ms": 1797319905212,
+  "fetched_at": "2026-12-23 11:16:47",
+  "fetched_at_ms": 1797995807887,
   "sources": {
     "performance": "https://fund.eastmoney.com/513030.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_513030.html"

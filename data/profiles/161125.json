@@ -2,13 +2,13 @@
   "code": "161125",
   "name": "易方达标普500指数人民币A",
   "performance": {
-    "one_month": -6.99,
-    "three_months": -8.16,
-    "six_months": -5.63,
-    "one_year": -2.36,
-    "three_years": 40.58,
-    "since_inception": 188.6,
-    "as_of": "2026-12-11",
+    "one_month": 5.96,
+    "three_months": -5.59,
+    "six_months": -3.33,
+    "one_year": 2.47,
+    "three_years": 42.54,
+    "since_inception": 199.58,
+    "as_of": "2026-12-21",
     "scale_billion": 15.26,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:43",
-  "fetched_at_ms": 1797319903117,
+  "fetched_at": "2026-12-23 11:16:46",
+  "fetched_at_ms": 1797995806762,
   "sources": {
     "performance": "https://fund.eastmoney.com/161125.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_161125.html"

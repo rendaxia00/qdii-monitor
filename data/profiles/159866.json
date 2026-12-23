@@ -2,13 +2,13 @@
   "code": "159866",
   "name": "日经ETF工银",
   "performance": {
-    "one_month": -5.09,
-    "three_months": -12.09,
-    "six_months": -12.75,
-    "one_year": 6.75,
-    "three_years": 53.16,
-    "since_inception": 43.22,
-    "as_of": "2026-12-14",
+    "one_month": 6.53,
+    "three_months": -8.68,
+    "six_months": -16.78,
+    "one_year": 13.68,
+    "three_years": 56.5,
+    "since_inception": 48.89,
+    "as_of": "2026-12-22",
     "scale_billion": 20.93,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:42",
-  "fetched_at_ms": 1797319902807,
+  "fetched_at": "2026-12-23 11:16:46",
+  "fetched_at_ms": 1797995806550,
   "sources": {
     "performance": "https://fund.eastmoney.com/159866.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_159866.html"

@@ -2,13 +2,13 @@
   "code": "520570",
   "name": "恒生科技ETF南方",
   "performance": {
-    "one_month": -5.01,
-    "three_months": -16.69,
-    "six_months": -24.06,
-    "one_year": -39.18,
+    "one_month": 0.72,
+    "three_months": -20.51,
+    "six_months": -23.38,
+    "one_year": -39.35,
     "three_years": null,
-    "since_inception": -42.4,
-    "as_of": "2026-12-14",
+    "since_inception": -43.75,
+    "as_of": "2026-12-22",
     "scale_billion": 24.73,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:46",
-  "fetched_at_ms": 1797319906766,
+  "fetched_at": "2026-12-23 11:16:50",
+  "fetched_at_ms": 1797995810416,
   "sources": {
     "performance": "https://fund.eastmoney.com/520570.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_520570.html"

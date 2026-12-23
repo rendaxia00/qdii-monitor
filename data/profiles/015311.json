@@ -2,13 +2,13 @@
   "code": "015311",
   "name": "华泰柏瑞恒生科技ETF联接",
   "performance": {
-    "one_month": -4.31,
-    "three_months": -15.86,
-    "six_months": -23.11,
-    "one_year": -37.84,
-    "three_years": -9.66,
-    "since_inception": -19.13,
-    "as_of": "2026-12-14",
+    "one_month": 1.37,
+    "three_months": -19.18,
+    "six_months": -22.06,
+    "one_year": -37.86,
+    "three_years": -7.73,
+    "since_inception": -20.62,
+    "as_of": "2026-12-22",
     "scale_billion": 25.67,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.25,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:33",
-  "fetched_at_ms": 1797319893239,
+  "fetched_at": "2026-12-23 11:16:37",
+  "fetched_at_ms": 1797995797432,
   "sources": {
     "performance": "https://fund.eastmoney.com/015311.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_015311.html"

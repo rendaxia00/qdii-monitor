@@ -2,13 +2,13 @@
   "code": "012752",
   "name": "建信纳斯达克100指数",
   "performance": {
-    "one_month": -6.81,
-    "three_months": -10.45,
-    "six_months": -11.04,
-    "one_year": -3.03,
-    "three_years": 48.69,
-    "since_inception": 71.97,
-    "as_of": "2026-12-11",
+    "one_month": 10.5,
+    "three_months": -8.22,
+    "six_months": -8.78,
+    "one_year": 3.82,
+    "three_years": 53.01,
+    "since_inception": 81.79,
+    "as_of": "2026-12-21",
     "scale_billion": 23.61,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.3,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:30",
-  "fetched_at_ms": 1797319890490,
+  "fetched_at": "2026-12-23 11:16:35",
+  "fetched_at_ms": 1797995795217,
   "sources": {
     "performance": "https://fund.eastmoney.com/012752.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_012752.html"

@@ -2,13 +2,13 @@
   "code": "017641",
   "name": "摩根标普500指数",
   "performance": {
-    "one_month": -6.68,
-    "three_months": -7.88,
-    "six_months": -5.14,
-    "one_year": -1.27,
-    "three_years": 39.73,
-    "since_inception": 56.71,
-    "as_of": "2026-12-11",
+    "one_month": 5.66,
+    "three_months": -5.54,
+    "six_months": -3.08,
+    "one_year": 3.17,
+    "three_years": 41.44,
+    "since_inception": 62.3,
+    "as_of": "2026-12-21",
     "scale_billion": 59.31,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:34",
-  "fetched_at_ms": 1797319894134,
+  "fetched_at": "2026-12-23 11:16:38",
+  "fetched_at_ms": 1797995798143,
   "sources": {
     "performance": "https://fund.eastmoney.com/017641.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_017641.html"

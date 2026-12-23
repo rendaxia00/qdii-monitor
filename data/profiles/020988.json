@@ -2,13 +2,13 @@
   "code": "020988",
   "name": "南方恒生科技ETF发起联接",
   "performance": {
-    "one_month": -4.76,
-    "three_months": -15.83,
-    "six_months": -23.09,
-    "one_year": -37.54,
+    "one_month": 0.79,
+    "three_months": -19.47,
+    "six_months": -22.27,
+    "one_year": -37.62,
     "three_years": null,
-    "since_inception": -11.53,
-    "as_of": "2026-12-14",
+    "since_inception": -13.45,
+    "as_of": "2026-12-22",
     "scale_billion": 6.32,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:36",
-  "fetched_at_ms": 1797319896555,
+  "fetched_at": "2026-12-23 11:16:40",
+  "fetched_at_ms": 1797995800277,
   "sources": {
     "performance": "https://fund.eastmoney.com/020988.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_020988.html"

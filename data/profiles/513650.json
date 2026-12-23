@@ -2,13 +2,13 @@
   "code": "513650",
   "name": "标普500ETF南方",
   "performance": {
-    "one_month": -7.35,
-    "three_months": -8.58,
-    "six_months": -5.88,
-    "one_year": -2.72,
-    "three_years": 43.47,
-    "since_inception": 70.86,
-    "as_of": "2026-12-11",
+    "one_month": 6.31,
+    "three_months": -5.89,
+    "six_months": -3.49,
+    "one_year": 2.35,
+    "three_years": 45.38,
+    "since_inception": 77.7,
+    "as_of": "2026-12-21",
     "scale_billion": 87.11,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:46",
-  "fetched_at_ms": 1797319906293,
+  "fetched_at": "2026-12-23 11:16:49",
+  "fetched_at_ms": 1797995809539,
   "sources": {
     "performance": "https://fund.eastmoney.com/513650.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_513650.html"

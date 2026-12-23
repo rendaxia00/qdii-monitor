@@ -2,13 +2,13 @@
   "code": "027765",
   "name": "嘉实恒生科技ETF发起联接",
   "performance": {
-    "one_month": -4.39,
-    "three_months": -15.69,
-    "six_months": -21.96,
-    "one_year": 43.55,
+    "one_month": 1.01,
+    "three_months": -19.45,
+    "six_months": -22.31,
+    "one_year": 41.94,
     "three_years": null,
-    "since_inception": -21.96,
-    "as_of": "2026-12-14",
+    "since_inception": -23.75,
+    "as_of": "2026-12-22",
     "scale_billion": 0.14,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:39",
-  "fetched_at_ms": 1797319899865,
+  "fetched_at": "2026-12-23 11:16:43",
+  "fetched_at_ms": 1797995803945,
   "sources": {
     "performance": "https://fund.eastmoney.com/027765.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_027765.html"

@@ -2,13 +2,13 @@
   "code": "013127",
   "name": "汇添富恒生科技ETF联接发起式",
   "performance": {
-    "one_month": -4.77,
-    "three_months": -15.94,
-    "six_months": -22.99,
-    "one_year": -37.5,
-    "three_years": -7.89,
-    "since_inception": -42.64,
-    "as_of": "2026-12-14",
+    "one_month": 0.54,
+    "three_months": -19.65,
+    "six_months": -22.33,
+    "one_year": -37.69,
+    "three_years": -6.22,
+    "since_inception": -43.94,
+    "as_of": "2026-12-22",
     "scale_billion": 11.4,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:31",
-  "fetched_at_ms": 1797319891918,
+  "fetched_at": "2026-12-23 11:16:35",
+  "fetched_at_ms": 1797995795779,
   "sources": {
     "performance": "https://fund.eastmoney.com/013127.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_013127.html"

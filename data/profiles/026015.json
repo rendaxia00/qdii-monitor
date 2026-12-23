@@ -2,13 +2,13 @@
   "code": "026015",
   "name": "宏利印度股票",
   "performance": {
-    "one_month": 4.04,
-    "three_months": 8.66,
-    "six_months": 14.72,
-    "one_year": 0.63,
+    "one_month": 0.85,
+    "three_months": 9.11,
+    "six_months": 8.9,
+    "one_year": -1.05,
     "three_years": null,
-    "since_inception": -1.93,
-    "as_of": "2026-12-11",
+    "since_inception": -2.47,
+    "as_of": "2026-12-21",
     "scale_billion": 0.06,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.3,
   "fund_type": "QDII-普通股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:39",
-  "fetched_at_ms": 1797319899119,
+  "fetched_at": "2026-12-23 11:16:42",
+  "fetched_at_ms": 1797995802921,
   "sources": {
     "performance": "https://fund.eastmoney.com/026015.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_026015.html"

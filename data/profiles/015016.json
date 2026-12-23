@@ -1,14 +1,14 @@
 {
   "code": "015016",
-  "name": "华安德国",
+  "name": "华安国际龙头",
   "performance": {
-    "one_month": -7.8,
-    "three_months": -8.47,
-    "six_months": -3.98,
-    "one_year": -9.91,
-    "three_years": 28.81,
-    "since_inception": 45.11,
-    "as_of": "2026-12-11",
+    "one_month": 1.27,
+    "three_months": -6.19,
+    "six_months": -5.65,
+    "one_year": -8.96,
+    "three_years": 29.31,
+    "since_inception": 46.62,
+    "as_of": "2026-12-21",
     "scale_billion": 2.49,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.2,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:32",
-  "fetched_at_ms": 1797319892369,
+  "fetched_at": "2026-12-23 11:16:36",
+  "fetched_at_ms": 1797995796574,
   "sources": {
     "performance": "https://fund.eastmoney.com/015016.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_015016.html"

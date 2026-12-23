@@ -2,13 +2,13 @@
   "code": "159742",
   "name": "恒生科技ETF博时",
   "performance": {
-    "one_month": -5.28,
-    "three_months": -17.25,
-    "six_months": -24.49,
-    "one_year": -39.56,
-    "three_years": -8.83,
-    "since_inception": -54.05,
-    "as_of": "2026-12-14",
+    "one_month": 0.38,
+    "three_months": -21.08,
+    "six_months": -23.83,
+    "one_year": -39.77,
+    "three_years": -7.14,
+    "since_inception": -55.15,
+    "as_of": "2026-12-22",
     "scale_billion": 34.37,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:44",
-  "fetched_at_ms": 1797319904282,
+  "fetched_at": "2026-12-23 11:16:46",
+  "fetched_at_ms": 1797995806495,
   "sources": {
     "performance": "https://fund.eastmoney.com/159742.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_159742.html"

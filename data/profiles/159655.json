@@ -2,13 +2,13 @@
   "code": "159655",
   "name": "标普500ETF华夏",
   "performance": {
-    "one_month": -7.11,
-    "three_months": -8.13,
-    "six_months": -5.76,
-    "one_year": -2.9,
-    "three_years": 42.8,
-    "since_inception": 71.92,
-    "as_of": "2026-12-11",
+    "one_month": 6.9,
+    "three_months": -5.18,
+    "six_months": -2.77,
+    "one_year": 2.69,
+    "three_years": 46.02,
+    "since_inception": 79.59,
+    "as_of": "2026-12-21",
     "scale_billion": 41.71,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:42",
-  "fetched_at_ms": 1797319902169,
+  "fetched_at": "2026-12-23 11:16:45",
+  "fetched_at_ms": 1797995805809,
   "sources": {
     "performance": "https://fund.eastmoney.com/159655.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_159655.html"

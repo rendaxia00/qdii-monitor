@@ -2,13 +2,13 @@
   "code": "539001",
   "name": "建信纳斯达克100指数",
   "performance": {
-    "one_month": -6.78,
-    "three_months": -10.39,
-    "six_months": -10.91,
-    "one_year": -2.74,
-    "three_years": 50.06,
-    "since_inception": 207.63,
-    "as_of": "2026-12-11",
+    "one_month": 10.53,
+    "three_months": -8.15,
+    "six_months": -8.64,
+    "one_year": 4.13,
+    "three_years": 54.42,
+    "since_inception": 225.21,
+    "as_of": "2026-12-21",
     "scale_billion": 43.74,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:46",
-  "fetched_at_ms": 1797319906974,
+  "fetched_at": "2026-12-23 11:16:50",
+  "fetched_at_ms": 1797995810807,
   "sources": {
     "performance": "https://fund.eastmoney.com/539001.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_539001.html"

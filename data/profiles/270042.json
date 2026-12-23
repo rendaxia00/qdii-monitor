@@ -1,14 +1,14 @@
 {
   "code": "270042",
-  "name": "广发纳斯达克100ETF联接人民币",
+  "name": "广发纳指100ETF联接人民币",
   "performance": {
-    "one_month": -7.4,
-    "three_months": -11.53,
-    "six_months": -12.89,
-    "one_year": -4.02,
-    "three_years": 45.53,
-    "since_inception": 771.74,
-    "as_of": "2026-12-11",
+    "one_month": 11.32,
+    "three_months": -9.32,
+    "six_months": -10.49,
+    "one_year": 3.33,
+    "three_years": 49.8,
+    "since_inception": 823.97,
+    "as_of": "2026-12-21",
     "scale_billion": 122.81,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:44",
-  "fetched_at_ms": 1797319904653,
+  "fetched_at": "2026-12-23 11:16:47",
+  "fetched_at_ms": 1797995807343,
   "sources": {
     "performance": "https://fund.eastmoney.com/270042.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_270042.html"

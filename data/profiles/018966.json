@@ -2,13 +2,13 @@
   "code": "018966",
   "name": "汇添富纳斯达克100ETF发起式联接",
   "performance": {
-    "one_month": -6.83,
-    "three_months": -11.02,
-    "six_months": -12.66,
-    "one_year": -4.26,
-    "three_years": 37.24,
-    "since_inception": 44.43,
-    "as_of": "2026-12-11",
+    "one_month": 11.13,
+    "three_months": -8.38,
+    "six_months": -10.21,
+    "one_year": 2.82,
+    "three_years": 41.31,
+    "since_inception": 52.94,
+    "as_of": "2026-12-21",
     "scale_billion": 20.35,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:34",
-  "fetched_at_ms": 1797319894727,
+  "fetched_at": "2026-12-23 11:16:38",
+  "fetched_at_ms": 1797995798676,
   "sources": {
     "performance": "https://fund.eastmoney.com/018966.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_018966.html"

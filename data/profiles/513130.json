@@ -2,13 +2,13 @@
   "code": "513130",
   "name": "恒生科技ETF华泰柏瑞",
   "performance": {
-    "one_month": -4.6,
-    "three_months": -16.65,
-    "six_months": -23.94,
-    "one_year": -39.18,
-    "three_years": -8.76,
-    "since_inception": -54.98,
-    "as_of": "2026-12-14",
+    "one_month": 1.45,
+    "three_months": -20.12,
+    "six_months": -22.99,
+    "one_year": -39.17,
+    "three_years": -6.46,
+    "since_inception": -55.84,
+    "as_of": "2026-12-22",
     "scale_billion": 321.51,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:46",
-  "fetched_at_ms": 1797319906001,
+  "fetched_at": "2026-12-23 11:16:48",
+  "fetched_at_ms": 1797995808483,
   "sources": {
     "performance": "https://fund.eastmoney.com/513130.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_513130.html"

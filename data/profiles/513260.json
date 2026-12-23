@@ -2,13 +2,13 @@
   "code": "513260",
   "name": "恒生科技ETF汇添富",
   "performance": {
-    "one_month": -5.1,
-    "three_months": -16.89,
-    "six_months": -24.16,
-    "one_year": -39.25,
-    "three_years": -7.35,
-    "since_inception": -12.44,
-    "as_of": "2026-12-14",
+    "one_month": 0.58,
+    "three_months": -20.75,
+    "six_months": -23.51,
+    "one_year": -39.44,
+    "three_years": -5.61,
+    "since_inception": -14.53,
+    "as_of": "2026-12-22",
     "scale_billion": 51.43,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:45",
-  "fetched_at_ms": 1797319905534,
+  "fetched_at": "2026-12-23 11:16:48",
+  "fetched_at_ms": 1797995808610,
   "sources": {
     "performance": "https://fund.eastmoney.com/513260.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_513260.html"

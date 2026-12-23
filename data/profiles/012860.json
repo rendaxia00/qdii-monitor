@@ -2,13 +2,13 @@
   "code": "012860",
   "name": "易方达标普500指数人民币C",
   "performance": {
-    "one_month": -7.02,
-    "three_months": -8.23,
-    "six_months": -5.79,
-    "one_year": -2.7,
-    "three_years": 39.2,
-    "since_inception": 65.52,
-    "as_of": "2026-12-11",
+    "one_month": 5.93,
+    "three_months": -5.67,
+    "six_months": -3.5,
+    "one_year": 2.11,
+    "three_years": 41.14,
+    "since_inception": 71.8,
+    "as_of": "2026-12-21",
     "scale_billion": 1.15,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.35,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:30",
-  "fetched_at_ms": 1797319890977,
+  "fetched_at": "2026-12-23 11:16:35",
+  "fetched_at_ms": 1797995795410,
   "sources": {
     "performance": "https://fund.eastmoney.com/012860.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_012860.html"

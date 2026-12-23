@@ -2,13 +2,13 @@
   "code": "513080",
   "name": "法国ETF华安",
   "performance": {
-    "one_month": -4.63,
-    "three_months": -7.01,
-    "six_months": -7.45,
-    "one_year": -9.52,
-    "three_years": 5.23,
-    "since_inception": 59.65,
-    "as_of": "2026-12-11",
+    "one_month": 1.2,
+    "three_months": -6,
+    "six_months": -10.88,
+    "one_year": -11.03,
+    "three_years": 2.75,
+    "since_inception": 58.25,
+    "as_of": "2026-12-21",
     "scale_billion": 11.11,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": null,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-15 15:31:44",
-  "fetched_at_ms": 1797319904903,
+  "fetched_at": "2026-12-23 11:16:47",
+  "fetched_at_ms": 1797995807952,
   "sources": {
     "performance": "https://fund.eastmoney.com/513080.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_513080.html"
