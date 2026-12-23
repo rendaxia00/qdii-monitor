@@ -1,14 +1,14 @@
 {
   "code": "006479",
-  "name": "广发纳斯达克100ETF联接人民币",
+  "name": "广发纳指100ETF联接人民币",
   "performance": {
-    "one_month": -7.26,
-    "three_months": -12.03,
-    "six_months": -14.69,
-    "one_year": -3.64,
-    "three_years": 40.16,
-    "since_inception": 215.8,
-    "as_of": "2026-12-14",
+    "one_month": 11.3,
+    "three_months": -9.37,
+    "six_months": -10.58,
+    "one_year": 3.14,
+    "three_years": 48.92,
+    "since_inception": 239.48,
+    "as_of": "2026-12-21",
     "scale_billion": 64.63,
     "scale_as_of": "2026-09-30"
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.2,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-16 11:16:38",
-  "fetched_at_ms": 1797390998928,
+  "fetched_at": "2026-12-23 15:31:50",
+  "fetched_at_ms": 1798011110293,
   "sources": {
     "performance": "https://fund.eastmoney.com/006479.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_006479.html"
