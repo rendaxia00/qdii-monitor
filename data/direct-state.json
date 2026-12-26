@@ -1771,14 +1771,60 @@
         "combined_share_limit": false,
         "confidence": "high"
       }
+    },
+    "AN202612261833166923": {
+      "parsed_at": "2026-12-26T03:16:01.885Z",
+      "parser_version": 2,
+      "fund_codes": [
+        "022664"
+      ],
+      "patch": {
+        "id": "AN202612261833166923",
+        "title": "华泰柏瑞纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)I类份额暂停申购(含定期定额投资)业务的公告",
+        "publish_date": "2026-12-26",
+        "effective_date": "2027-01-04",
+        "status": "暂停申购",
+        "direct_amount": null,
+        "distribution_amount": null,
+        "direct_specified": false,
+        "distribution_specified": false,
+        "generic_specified": false,
+        "channel_split": false,
+        "channel_ratio": null,
+        "combined_share_limit": false,
+        "confidence": "high"
+      }
+    },
+    "AN202612261833166926": {
+      "parsed_at": "2026-12-26T03:16:01.976Z",
+      "parser_version": 2,
+      "fund_codes": [
+        "022680"
+      ],
+      "patch": {
+        "id": "AN202612261833166926",
+        "title": "华泰柏瑞南方东英恒生科技指数交易型开放式指数证券投资基金联接基金(QDII)I类份额暂停申购(含定期定额投资、转换转入)业务的公告",
+        "publish_date": "2026-12-26",
+        "effective_date": "2027-01-04",
+        "status": "暂停申购",
+        "direct_amount": null,
+        "distribution_amount": null,
+        "direct_specified": false,
+        "distribution_specified": false,
+        "generic_specified": false,
+        "channel_split": false,
+        "channel_ratio": null,
+        "combined_share_limit": false,
+        "confidence": "high"
+      }
     }
   },
   "baseline_as_of": "2026-09-24",
-  "updated_at": "2026-12-25T07:31:33.520Z",
+  "updated_at": "2026-12-26T03:16:07.130Z",
   "last_scan": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "scanned": 153,
-    "parsed": 0,
+    "parsed": 2,
     "discovered": 0,
     "errors": 0
   },

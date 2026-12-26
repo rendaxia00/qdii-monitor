@@ -5,10 +5,10 @@
     "one_month": null,
     "three_months": null,
     "six_months": null,
-    "one_year": 38.6,
+    "one_year": 30.39,
     "three_years": null,
-    "since_inception": -0.49,
-    "as_of": "2026-12-17",
+    "since_inception": -2.17,
+    "as_of": "2026-12-24",
     "scale_billion": null,
     "scale_as_of": null
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.3,
   "fund_type": "QDII-普通股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-19 11:16:39",
-  "fetched_at_ms": 1797650199240,
+  "fetched_at": "2026-12-26 11:16:42",
+  "fetched_at_ms": 1798255002855,
   "sources": {
     "performance": "https://fund.eastmoney.com/031364.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_031364.html"

@@ -5,10 +5,10 @@
     "one_month": null,
     "three_months": null,
     "six_months": null,
-    "one_year": 51.75,
+    "one_year": 38.01,
     "three_years": null,
-    "since_inception": -0.41,
-    "as_of": "2026-12-17",
+    "since_inception": 1.68,
+    "as_of": "2026-12-24",
     "scale_billion": null,
     "scale_as_of": null
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.18,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-19 11:16:38",
-  "fetched_at_ms": 1797650198705,
+  "fetched_at": "2026-12-26 11:16:42",
+  "fetched_at_ms": 1798255002266,
   "sources": {
     "performance": "https://fund.eastmoney.com/030959.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_030959.html"
