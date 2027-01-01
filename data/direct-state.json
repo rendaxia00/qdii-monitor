@@ -2013,13 +2013,13 @@
     }
   },
   "baseline_as_of": "2026-09-24",
-  "updated_at": "2027-01-01T03:15:58.314Z",
+  "updated_at": "2027-01-01T07:31:15.278Z",
   "last_scan": {
     "as_of": "2027-01-01",
-    "scanned": 152,
+    "scanned": 153,
     "parsed": 0,
     "discovered": 0,
-    "errors": 1
+    "errors": 0
   },
   "discovered_funds": [
     {
