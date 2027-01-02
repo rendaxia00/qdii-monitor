@@ -2,13 +2,13 @@
   "code": "030886",
   "name": "华安国际龙头",
   "performance": {
-    "one_month": null,
+    "one_month": 3.26,
     "three_months": null,
     "six_months": null,
-    "one_year": 38.01,
+    "one_year": 37.31,
     "three_years": null,
-    "since_inception": 2.87,
-    "as_of": "2026-12-24",
+    "since_inception": 3.26,
+    "as_of": "2026-12-30",
     "scale_billion": null,
     "scale_as_of": null
   },
@@ -18,11 +18,11 @@
   "scale_as_of": null,
   "management_fee": 0.48,
   "custody_fee": 0.2,
-  "sales_service_fee": 0,
+  "sales_service_fee": 0.2,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-26 11:16:41",
-  "fetched_at_ms": 1798255001537,
+  "fetched_at": "2027-01-02 11:31:05",
+  "fetched_at_ms": 1798860665983,
   "sources": {
     "performance": "https://fund.eastmoney.com/030886.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_030886.html"

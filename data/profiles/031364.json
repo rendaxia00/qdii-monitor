@@ -2,13 +2,13 @@
   "code": "031364",
   "name": "宏利印度股票",
   "performance": {
-    "one_month": null,
+    "one_month": -3.18,
     "three_months": null,
     "six_months": null,
-    "one_year": 30.39,
+    "one_year": 29.79,
     "three_years": null,
-    "since_inception": -2.17,
-    "as_of": "2026-12-24",
+    "since_inception": -3.18,
+    "as_of": "2026-12-30",
     "scale_billion": null,
     "scale_as_of": null
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.3,
   "fund_type": "QDII-普通股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-26 11:16:42",
-  "fetched_at_ms": 1798255002855,
+  "fetched_at": "2027-01-02 11:31:06",
+  "fetched_at_ms": 1798860666800,
   "sources": {
     "performance": "https://fund.eastmoney.com/031364.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_031364.html"

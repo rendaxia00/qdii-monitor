@@ -2,13 +2,13 @@
   "code": "030186",
   "name": "天弘越南市场股票发起",
   "performance": {
-    "one_month": null,
+    "one_month": -6.03,
     "three_months": null,
     "six_months": null,
-    "one_year": 30.39,
+    "one_year": 29.79,
     "three_years": null,
-    "since_inception": -6.37,
-    "as_of": "2026-12-24",
+    "since_inception": -6.03,
+    "as_of": "2026-12-30",
     "scale_billion": null,
     "scale_as_of": null
   },
@@ -21,8 +21,8 @@
   "sales_service_fee": 0.25,
   "fund_type": "QDII-普通股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-26 11:16:40",
-  "fetched_at_ms": 1798255000494,
+  "fetched_at": "2027-01-02 11:31:05",
+  "fetched_at_ms": 1798860665547,
   "sources": {
     "performance": "https://fund.eastmoney.com/030186.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_030186.html"

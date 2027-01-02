@@ -2,13 +2,13 @@
   "code": "032025",
   "name": "南方纳斯达克100指数发起",
   "performance": {
-    "one_month": null,
+    "one_month": 2.36,
     "three_months": null,
     "six_months": null,
-    "one_year": 38.01,
+    "one_year": 37.31,
     "three_years": null,
-    "since_inception": 4.01,
-    "as_of": "2026-12-24",
+    "since_inception": 2.36,
+    "as_of": "2026-12-30",
     "scale_billion": null,
     "scale_as_of": null
   },
@@ -18,11 +18,11 @@
   "scale_as_of": null,
   "management_fee": 0.3,
   "custody_fee": 0.15,
-  "sales_service_fee": 0,
+  "sales_service_fee": 0.1,
   "fund_type": "指数型-海外股票",
   "purchase_fee": null,
-  "fetched_at": "2026-12-26 11:16:43",
-  "fetched_at_ms": 1798255003595,
+  "fetched_at": "2027-01-02 11:31:07",
+  "fetched_at_ms": 1798860667233,
   "sources": {
     "performance": "https://fund.eastmoney.com/032025.html",
     "overview": "https://fundf10.eastmoney.com/jbgk_032025.html"
